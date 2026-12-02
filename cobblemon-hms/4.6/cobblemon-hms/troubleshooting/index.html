@@ -766,6 +766,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#a-quick-click-does-nothing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A quick click does nothing
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#a-pokemon-does-not-offer-an-hm" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -781,6 +792,28 @@
     <span class="md-ellipsis">
       
         My Pokémon refuses to do HMs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#outrage-or-calm-mind-says-busy-in-a-battle-with-refuse-in-battle-off" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Outrage or Calm Mind says "busy" in a battle with Refuse in battle off
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#catching-a-trainer-ditto-kicked-me-out-of-the-world" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Catching a Trainer Ditto kicked me out of the world
       
     </span>
   </a>
@@ -935,6 +968,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#a-quick-click-does-nothing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A quick click does nothing
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#a-pokemon-does-not-offer-an-hm" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -950,6 +994,28 @@
     <span class="md-ellipsis">
       
         My Pokémon refuses to do HMs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#outrage-or-calm-mind-says-busy-in-a-battle-with-refuse-in-battle-off" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Outrage or Calm Mind says "busy" in a battle with Refuse in battle off
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#catching-a-trainer-ditto-kicked-me-out-of-the-world" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Catching a Trainer Ditto kicked me out of the world
       
     </span>
   </a>
@@ -1002,7 +1068,7 @@
               
               <article class="md-content__inner md-typeset">
                 
-    <p class="wiki-mod-version" data-modrinth="JNfSyMuQ" data-version="4.6.6">Documented against Cobblemon HMs 4.6.6</p>
+    <p class="wiki-mod-version" data-modrinth="JNfSyMuQ" data-version="4.6.38">Documented against Cobblemon HMs 4.6.38</p>
   
                   
 
@@ -1028,6 +1094,10 @@ lent move again in that Pokémon's wheel to hand it back, or recall the Pokémon
 (the side "back" button; it was <code>H</code> before 4.6.6, which Action Combat, Accessories and Essential
 also use). No side button, or another mod uses it? Rebind <strong>Activate HM</strong> in Controls → Cobblemon
 HMs. A key shown in red there is shared with another action, and on Fabric only one of them works.</p>
+<h2 id="a-quick-click-does-nothing">A quick click does nothing<a class="headerlink" href="#a-quick-click-does-nothing" title="Permanent link">&para;</a></h2>
+<p>Before 4.6.22 a click shorter than one game tick (fast clicking, low frame rate) could be lost, and
+the next click on a block or a Pokémon did nothing. Update: every click now counts, and a short tap
+of the Activate HM key fires too. Holding the button still fires once.</p>
 <h2 id="a-pokemon-does-not-offer-an-hm">A Pokémon does not offer an HM<a class="headerlink" href="#a-pokemon-does-not-offer-an-hm" title="Permanent link">&para;</a></h2>
 <p>By default it has to have <strong>learned the move</strong>: one of its four, or one it learned and swapped out.
 A move it could learn but never did does not count, unless the server turned <em>Pokémon must have
@@ -1037,6 +1107,13 @@ be enabled on the server.</p>
 <p>Its <strong>friendship ran out</strong>. HMs cost a Pokémon fullness, and once it is empty each point it cannot
 pay costs it friendship; at 0 friendship it refuses. Feed it berries (right-click it with any berry)
 and raise its friendship again. See <a href="../pokemon/#keeping-it-fed">Keeping it fed</a>.</p>
+<h2 id="outrage-or-calm-mind-says-busy-in-a-battle-with-refuse-in-battle-off">Outrage or Calm Mind says "busy" in a battle with Refuse in battle off<a class="headerlink" href="#outrage-or-calm-mind-says-busy-in-a-battle-with-refuse-in-battle-off" title="Permanent link">&para;</a></h2>
+<p>Fixed in 4.6.8. With the switch off they now work in a Cobblemon battle or an Action Combat fight;
+only an evolving Pokémon or one being caught still counts as busy. See
+<a href="../configuration/">Configuration</a>.</p>
+<h2 id="catching-a-trainer-ditto-kicked-me-out-of-the-world">Catching a Trainer Ditto kicked me out of the world<a class="headerlink" href="#catching-a-trainer-ditto-kicked-me-out-of-the-world" title="Permanent link">&para;</a></h2>
+<p>Fixed in 4.6.7 ("Internal Exception: EncoderException", mostly on NeoForge and on servers). The
+caught Ditto is still an ordinary, non-shiny Ditto.</p>
 <h2 id="there-is-no-config-button-on-neoforge">There is no Config button on NeoForge<a class="headerlink" href="#there-is-no-config-button-on-neoforge" title="Permanent link">&para;</a></h2>
 <p>The config screen needs <strong>Cloth Config</strong>, an optional dependency on NeoForge. Install it, or use
 <code>/hms config</code> instead, which works without it.</p>
