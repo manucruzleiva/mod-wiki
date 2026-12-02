@@ -48,7 +48,7 @@ extra:
     raid-icons:     { name: Cobblemon Raid Icons,           version: 3.1.3, modrinth: S01tPZTk, repo: cobblemon-raid-icons }
     champions:      { name: Cobblemon Champions Training,   version: 2.4.9, modrinth: PlTQXswh, repo: cobblemon-champions-training }
     tree-carve:     { name: Tree Carve,                     version: 2.0.25, modrinth: qkkteeJr, repo: tree-carve }
-    mid-battle-exp: { name: Cobblemon Mid-Battle EXP,       version: 2.3.0, modrinth: ShgrcSQY, repo: cobblemon-mid-battle-exp }
+    mid-battle-exp: { name: Cobblemon Mid-Battle EXP,       version: 2.3.8, modrinth: ShgrcSQY, repo: cobblemon-mid-battle-exp }
     poketowns:      { name: Cobblemon PokeTowns,            version: 0.0.17 }
     action-combat:  { name: Cobblemon Action Combat,        version: 0.1.53, repo: cobblemon-action-combat }
     poketrades:     { name: Cobblemon PokeTrades,           version: 0.0.26, repo: cobblemon-poketrades }

@@ -26,6 +26,16 @@ installed, and a won battle against an NPC trainer pays a victory bonus; check
 [The settings that matter](getting-started.md#the-settings-that-matter) and
 [More ways to earn](how-it-works.md#more-ways-to-earn).
 
+## Shift + right-click with a candy does nothing on NeoForge
+
+Edible candies did not work on NeoForge in 2.3.0, even with `/midbattleexp ediblecandy true`.
+Update to 2.3.1 or newer on the server and on every player's game. Fabric was not affected.
+
+## The victory bonus line never shows up
+
+Before 2.3.2 the bonus was paid but its line was lost, because the battle had already closed.
+From 2.3.2 it shows up in chat. Wild battles and PvP pay no bonus, so they show nothing.
+
 ## I get vanilla XP from battles
 
 That is the Trainer's share (a tenth of your Pokémon's EXP). An operator turns it off with
