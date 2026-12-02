@@ -154,7 +154,7 @@ tree falls and drops its logs as Dynamic Trees decides.
 **Cooldown:** 2s · **Power:** radius 3 (a **7×7** patch)
 
 Instantly grows **every crop around you** to full maturity — handy for fast harvests — and does
-the same for saplings and berry trees.
+the same for saplings and berry trees. A berry tree goes all the way to ripe fruit in one burst.
 
 The bare ground answers too, and it answers in **flowers**: a burst leaves a meadow rather than a
 lawn, with the odd blade of grass among it. The blooms are ones that belong to the biome you are
