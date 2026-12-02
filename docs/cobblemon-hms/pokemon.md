@@ -34,6 +34,11 @@ before when they would, and feed it too. Sneak + right-click still opens the int
 it cannot pay costs it **5 friendship**, and it sulks while that happens. **At 0 friendship it
 refuses to do HMs** until its friendship comes back up.
 
+**Battles are free.** While you are in a battle (a Cobblemon battle or a Cobblemon Action Combat
+fight), and while the Pokémon is out fighting, it pays no fullness and no friendship, and none of the
+upkeep messages show up, whatever moves it uses. Auras that are already on keep working. The upkeep
+picks up again when the fight ends.
+
 Operators can change every one of these numbers, world-wide or for each HM on its own, or switch the
 upkeep off: see [Configuration](configuration.md#pokemon-upkeep).
 
