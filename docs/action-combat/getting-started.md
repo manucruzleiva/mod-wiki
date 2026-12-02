@@ -8,7 +8,7 @@ Action Combat targets **Minecraft 1.21.1** on **Fabric** and **NeoForge**, with 
 | --- | --- |
 | Minecraft 1.21.1 | |
 | Fabric Loader **or** NeoForge | the jar for your loader |
-| Fabric Language Kotlin **or** Kotlin for Forge | the one for your loader |
+| Fabric Language Kotlin **or** Kotlin for Forge | the one for your loader; on NeoForge, Kotlin for Forge **5.10 or newer** |
 | Architectury API | both loaders |
 | [Cobblemon](https://modrinth.com/mod/cobblemon) 1.8 | |
 

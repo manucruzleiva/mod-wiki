@@ -13,6 +13,11 @@ battles are always turn-based, and so is a battle with a player morphed with Syn
 The server runs Action Combat and your game does not, or runs another version. Install the same
 version as the server.
 
+## NeoForge shows a missing-dependency screen for Kotlin for Forge
+
+Action Combat needs Kotlin for Forge **5.10 or newer** on NeoForge (as Cobblemon 1.8.1 does). Update
+it; an older one used to crash the server on rejoin instead.
+
 ## Q does nothing
 
 It needs **Cobblemon: Mega Showdown**, the right held item and key item ([Battle
