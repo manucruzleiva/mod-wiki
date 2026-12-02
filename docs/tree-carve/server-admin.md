@@ -12,8 +12,11 @@ Everything here needs **operator level 2**.
 | `/treecarve config reset` | Puts every setting back to its default. `reset <key>` does one. |
 | `/treecarve reload` | Re-reads the file after you edited it by hand. |
 
-Settings are saved to `config/tree_carve.json`. If the file cannot be read, it is left untouched and
-the server runs on the defaults until you fix it and run `/treecarve reload`.
+Settings are saved to `config/tree_carve.json`. Reading the file is all or nothing: if it is not valid
+JSON, or any value is wrong or of the wrong type, nothing changes, the file is left untouched and the
+log (and the reply to `/treecarve reload`) says the settings in force are kept. Fix it and run
+`/treecarve reload`. A good file is applied on top of the defaults, so a key you delete from it goes
+back to its default.
 
 ### What can be carved
 
