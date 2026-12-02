@@ -58,6 +58,8 @@ By default everything is paid in experience. A server can bill in **money** inst
   exist), everything is paid in experience, whatever the setting says.
 - **Impactor goes on the server only.** The server works out whether its money can be charged, so
   players never need Impactor on their own game.
+- **Tested with Impactor 5.3.0** on Fabric and NeoForge: every release from 2.4.1 is checked
+  paying training in an Impactor currency before it ships.
 
 Whenever money can pay, the page cannot see your balance, so the buttons stay live and the server is
 the one that decides whether you can afford it.
