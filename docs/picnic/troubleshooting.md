@@ -17,7 +17,8 @@ The table tells you which of two things went wrong:
   `/picnic config platforms enabled true`.
 - **"…there was nowhere around here to spawn any."** There's no ground near your altitude inside the table's radius,
   for example a tiny platform over the void. Make the platform bigger, or widen the table's reach with
-  `/picnic config reroll radius <tier> <blocks>`.
+  `/picnic config reroll radius <tier> <blocks>`. On Cobblemon 1.8.0, Picnic before 5.1.25 also said
+  this on very flat ground (flat grass or a flat platform); update Picnic and it spawns there.
 - **"The area is still loading. Try again in a moment."** You just arrived (a teleport, a waystone, fast
   flight) and the Pokémon around you haven't loaded yet. Nothing was spent and nothing was despawned. Wait a
   second or two and click again (5.1.4+).
