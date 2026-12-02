@@ -24,7 +24,7 @@ live under [`/routes`](../routes/commands.md) — the two never mix.
 | `/nuzlocke set <option> <value>` | 🛡️ | The older spelling of `config set`, kept working, with the same checks. |
 | `/nuzlocke debug exp` | 🛡️ | Log what the level cap decides for each EXP gain. |
 | `/nuzlocke soullink …` | 👤 | The co-op suite — see [Soul Link](soul-link.md). |
-| `/pokemonrestart` | 👤 | Wipe your own run and start over. Its own command, not a `/nuzlocke` one — it belongs to the player whose run it is. Type it twice to confirm. It also takes you out of any Soul Link, forgets a trainer battle you walked away from, and offers the Gym Leader Challenge again when you pick your new starter. |
+| `/pokemonrestart` (or `/pokerestart`) | 👤 | Wipe your own run and start over: party, PC and nuzlocke run together, then a new starter. Its own command, not a `/nuzlocke` one — it belongs to the player whose run it is. Type it twice to confirm. It also takes you out of any Soul Link, forgets a trainer battle you walked away from, and offers the Gym Leader Challenge again when you pick your new starter. |
 
 ### `/nuzlocke soullink`
 
