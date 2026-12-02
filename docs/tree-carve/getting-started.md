@@ -17,6 +17,9 @@ right-click carves.
 Out of the box, a log that is already stripped cannot be carved: an axe could not take the message
 off it again. A server can change which blocks take a carving.
 
+In adventure mode, like any game mode that does not let you change blocks, you cannot carve or erase
+a carving. A server can allow it with the `adventureRules` setting.
+
 Opening the screen is free. Writing a message costs **1 durability** from the sword and plays a
 carving sound; close the screen without changing anything and nothing is spent. A server may change
 the cost.
