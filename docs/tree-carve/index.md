@@ -58,6 +58,6 @@ written on, which is why a carving is worth walking to.
 
 <!-- mod-spec -->
 
-Each Minecraft version has its own jar, and the file name ends in it (`tree-carve-fabric-2.0.0+26.3.jar`).
+Each Minecraft version has its own jar, and the file name ends in it (`tree-carve-fabric-2.0.25+26.3.jar`).
 Drop the one for your Minecraft version and loader into `mods/`, never both loaders at once. New
 here? Start with **[Getting Started](getting-started.md)**.

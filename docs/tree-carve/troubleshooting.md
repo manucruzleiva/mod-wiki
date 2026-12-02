@@ -24,7 +24,7 @@ like any other.
 ## The wrong jar
 
 Each Minecraft version has its own jar, and its file name ends in that version
-(`tree-carve-fabric-2.0.0+26.3.jar`). Use the one for your Minecraft version and loader, never both
+(`tree-carve-fabric-2.0.25+26.3.jar`). Use the one for your Minecraft version and loader, never both
 loaders at once.
 
 ## My custom symbol sheet looks wrong

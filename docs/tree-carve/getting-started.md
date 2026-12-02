@@ -100,6 +100,10 @@ Stripping converts the **whole block**, not the face you were pointing at, so ev
 log is gone, not only the one in front of you. An axe on a log with nothing carved on it behaves as
 it always has.
 
+The message goes only when the log really is stripped. If the axe does not strip it (adventure mode,
+a shield in the off-hand without sneaking, another mod cancelling the click), the bark and the message
+both stay.
+
 ![Two oak logs side by side: one carved with "HELLO" and a heart, the other stripped, with the message gone](assets/axe-before-after.jpg)
 
 ## What a carving does not survive
