@@ -44,7 +44,8 @@ The fight is won once every wild Pokémon in it is knocked out or caught.
 
 With **PokeBelt**, **B** makes your Trainer throw the belt's selected ball at the target you locked
 (or the one you face). It is Cobblemon's own ball and catch rate, so anything that listens to
-captures still hears it. A wild Pokémon can dodge the ball, half as often as it dodges moves.
+captures still hears it. A wild Pokémon can dodge the ball, half as often as it dodges moves. The ball flies past your own
+Pokémon (the one you drive or any other of yours still out) and reaches the wild one behind it.
 Catching the last wild Pokémon wins the fight. Without PokeBelt, B tells you a belt is needed.
 
 ## Knock-outs, switching and running
@@ -71,6 +72,10 @@ Cobblemon's own NPC trainers send their party out in front of them one at a time
 each fighting like a wild Pokémon that never flees. The next comes out 1.5 seconds after one faints.
 They **switch** out of a bad type matchup, or under 25 % HP for a healthier Pokémon, at most once
 every 10 seconds. Beating the whole party wins.
+
+Once the NPC has a Pokémon out, that Pokémon (the nearest one in doubles) is the opponent you face:
+the HUD shows it as your target, a status move cast without a lock (Growl, Leer, Thunder Wave...)
+lands on it, and `/cac hit` finds it. The trainer's own body counts only while none is out.
 
 Pokémon on the other side now dodge each other's casts too (0.1.52 and later): a move started by a
 wild Pokémon or an NPC trainer's Pokémon warns the other side's wild or NPC Pokémon the same way

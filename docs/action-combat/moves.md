@@ -35,7 +35,9 @@ seconds per Pokémon. It comes off the Pokémon's real HP.
 
 ## Secondary effects and status
 
-- **Stat stages** up to ±6, cleared when the Pokémon is recalled (0.1.50 and later: **accuracy and
+- **Stat stages** up to ±6, cleared when the Pokémon leaves the field mid-fight (a switch, a
+  knock-out or any other recall), together with its fight clocks (Toxic's escalation, confusion, a
+  charge or a recharge) (0.1.50 and later: **accuracy and
   evasion** count too, see below); **drain**, **recoil**,
   **multi-hit** (2-5 at the games' odds), **healing**, **recharge** (Hyper Beam stuns for 2 s) and
   **two-turn moves** (out of reach while flying or digging).
@@ -69,7 +71,7 @@ real-time fight; it still works in turn-based battles.
 
 ## Under water
 
-A land Pokémon has 10 seconds of air under water, then loses 5 % of its HP each second until it comes
+A land Pokémon has 10 seconds of air under water (`breath air_seconds`), then loses 5 % of its HP each second until it comes
 up. Water types and water-breathers never run out, and Fire types are hurt by water.
 
 ## Battle gimmicks

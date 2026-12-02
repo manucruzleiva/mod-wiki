@@ -10,7 +10,7 @@ own with what it holds, so the tree can be walked with Tab.
 | `/cac reset` | every setting back to its default |
 | `/cac reload` | reread the config file |
 | `/cac move <move>` | one move's real-time numbers |
-| `/cac hit <move>` | the Pokémon you drive hits its opponent once, with the numbers in chat |
+| `/cac hit <move>` | the Pokémon you drive hits its opponent once, with the numbers in chat; a knock-out counts like one from a move (EXP, end of the fight) |
 | `/cac arena add <name> <from> <to>` | mark a box where no move breaks a block |
 | `/cac arena remove <name>` · `/cac arena list` | manage the arenas of your dimension |
 | `/cac debug events` | print Action Combat's events in your chat (for mod authors) |
@@ -46,5 +46,6 @@ Every feature has `enabled` plus its own settings, saved to the config file as s
 | `wild_ai dodge_npc_casts` | on | wild and NPC Pokémon dodge each other's casts, not only a player's |
 | `wild_ai type_aware` | on | a wild Pokémon weighs its moves' power by type effectiveness |
 | `wild_ai status_weight` | 30 (0 = no Status moves) | how likely a wild Pokémon is to use a Status move that would do something |
+| `breath air_seconds` | 10 (1-120) | a land Pokémon's air under water; a lower value takes effect at once, even for one already diving |
 | `gimmicks dynamax_seconds` | 20 | how long a Dynamax lasts |
 | `block_damage soft_power` / `stone_power` | 60 / 100 | the power to break soft blocks and stone |
