@@ -22,6 +22,10 @@ Pokémon's HP (not only its body's) every second. The countdown is not touched b
     The window opens for wild Pokémon beaten in a battle that a player won. A Pokémon that was never
     in a battle with a player is left to Cobblemon as usual.
 
+The window opens however the battle began, even one started in the same tick the wild appeared (a
+spawn-and-battle command or another mod), and on a server it does not depend on other players: a long
+battle keeps its window when someone else starts a wild battle meanwhile.
+
 ## Why it is easy to catch
 
 The window puts the Pokémon to **sleep** (the status, not just the pose) and pins it at **1 HP**.
@@ -31,7 +35,8 @@ the formula allows. Your ball, your Pokémon's level and the Pokémon's catch ra
 ## Catching it
 
 Throw any Poké Ball. A successful catch ends the window and the Pokémon goes to your party or PC through
-Cobblemon's normal capture flow.
+Cobblemon's normal capture flow. The caught Pokémon's old body is let go at once, so your next battles
+(wild, NPC or PvP) start as usual. A capture that is aborted keeps the Pokémon down in its window.
 
 ## A missed ball
 
