@@ -54,7 +54,7 @@ extra:
     poketrades:     { name: Cobblemon PokeTrades,           version: 0.0.36, repo: cobblemon-poketrades }
     pokegyms:       { name: Cobblemon PokeGyms,             version: 0.0.56, repo: cobblemon-pokegyms }
     defeated-catch-chance: { name: Cobblemon Defeated Catch Chance, version: 0.0.16, repo: cobblemon-defeated-catch-chance }
-    trainers-satchel: { name: Cobblemon Trainer's Satchel, version: 0.0.20, repo: cobblemon-trainers-satchel }
+    trainers-satchel: { name: Cobblemon Trainer's Satchel, version: 0.0.28, repo: cobblemon-trainers-satchel }
   deps:
     fabric-api:     { name: Fabric API,                  modrinth: fabric-api }
     flk:            { name: Fabric Language Kotlin,      modrinth: fabric-language-kotlin }

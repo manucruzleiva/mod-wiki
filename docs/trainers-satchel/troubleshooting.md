@@ -31,6 +31,17 @@ Action Combat's bag, and on Fabric only one action per key works. A key you set 
 was: rebind **Plant from the satchel** under Controls if it clashes with another mod
 ([Planting from the bag](in-the-field.md#planting-from-the-bag)).
 
+## The server crashes when someone opens the satchel (NeoForge)
+
+The crash names `IllegalAccessError` and `SimpleContainer.items`. It came from builds before 0.0.27 on
+NeoForge; update the satchel. Fabric never had it.
+
+## A PC storage cell shows 64 but I stored more
+
+Builds before 0.0.21 cut the cell's number, the short count and the "Stored: N" tooltip to one stack.
+Nothing was lost: update and the cell shows the real total, also in the Soul Link shared storage
+([PC Item Storage](pc-storage.md)).
+
 ## Right-clicking the PC does not ask anything
 
 `pc_storage` is switched off on the server, so the PC opens straight to Cobblemon's PC
