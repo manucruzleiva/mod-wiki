@@ -1,39 +1,5 @@
 name: Wiki
 
-# Publishes the wiki to gh-pages: every mod as its own versioned site, with mike, plus the landing at
-# the root.
-#
-#   gh-pages/
-#   ├── index.html, reporting/, license/, 404.html, …   the landing (mkdocs.landing.yml), unversioned
-#   └── <mod>/                                        one mike prefix per mkdocs.<mod>.yml
-#       ├── versions.json, index.html                 mike's; index.html redirects to latest/
-#       ├── <minor>/   latest -> highest <minor>      one snapshot per minor of the mod
-#       └── assets/                                   the mod's logo, which the landing draws
-#
-# The version is the minor of `extra.mod_versions.<mod>.version` in mkdocs.base.yml (1.2.119 -> 1.2),
-# the number that is bumped when the mod is published. A patch overwrites its own minor, and latest
-# moves only to a minor at least as high as every one already deployed, so documenting an older
-# minor never pulls it back.
-#
-# A pre-release (2.0.0-beta.2) goes to its own snapshot, `<minor>-<tag>` (2.0-beta), and never takes
-# latest or the default: a reader who opens a mod lands on what they can actually download.
-#
-# A manual run can deploy one mod from an older commit, for a version that main no longer describes:
-# `mod` + `ref` (+ `version` when the label at that commit is not the one to show). That is how the
-# Routes 2.0-beta pages, which main reverted to 1.2.119, are published: mod=routes, ref=754181d,
-# version=2.0.0-beta.2. Only that mod is deployed; the landing always comes from main.
-#
-# A push deploys only the mods whose pages it touched; anything shared (base config, overrides,
-# hooks, docs/assets, docs/stylesheets, this file) redeploys them all. Nothing replaces the branch
-# wholesale any more — the old peaceiris clean replace would wipe every other mod's versions — so the
-# landing step does the cleaning by hand: at the root only the landing and the mod prefixes survive,
-# and inside a prefix only what its versions.json lists.
-#
-# The docs live in this repo and nowhere else, so there are no cross-repo credentials: a mod's
-# publish.yml cannot trigger this, by design.
-#
-# Setup (already done): Settings -> Pages -> Source = "Deploy from a branch" -> gh-pages / (root).
-
 on:
   push:
     branches: [main]
@@ -58,8 +24,6 @@ on:
 permissions:
   contents: write
 
-# Queued, never cancelled: each run deploys only the mods its push touched, so cancelling one for
-# the next would lose the first one's mods.
 concurrency:
   group: wiki
   cancel-in-progress: false
@@ -70,7 +34,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          # The diff against the previous push picks the mods, and mike commits on top of gh-pages.
           fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
@@ -81,8 +44,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch origin gh-pages:gh-pages
 
-      # Every site, every time, before gh-pages is touched: --strict so a dangling internal link fails
-      # the run instead of shipping a broken page. mike's own build is not strict.
       - name: Build every site (--strict)
         run: |
           for f in mkdocs.*.yml; do
@@ -111,7 +72,6 @@ jobs:
             exit 0
           fi
           all=0 picked=""
-          # A manual run, or a push whose previous commit is gone (first push, force push): all.
           if [ "$EVENT" != push ] || ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
             all=1
           else
@@ -122,14 +82,12 @@ jobs:
                 mkdocs.*.yml) m=${f#mkdocs.}; picked="$picked ${m%.yml}" ;;
                 docs/*/*) m=${f#docs/}; m=${m%%/*}
                   if is_mod "$m"; then picked="$picked $m"; else all=1; fi ;;
-                # Pages at the root of docs/ are the landing's, which is published on every run.
                 docs/*) ;;
                 overrides/*|hooks/*|.github/workflows/deploy.yml) all=1 ;;
               esac
             done < <(git diff --name-only "$BEFORE" "$GITHUB_SHA")
           fi
           [ $all = 1 ] && picked="$mods"
-          # A deleted mod's config still shows up in the diff: only mods that exist are deployed.
           list=$(for m in $picked; do is_mod "$m" && echo "$m"; done | sort -u | tr '\n' ' ')
           echo "mods=$mods" >> "$GITHUB_OUTPUT"
           echo "deploy=$list" >> "$GITHUB_OUTPUT"
@@ -143,7 +101,6 @@ jobs:
         run: |
           src=$PWD
           if [ -n "$REF" ]; then
-            # The old pages, with today's mike: a worktree of that commit, built --strict like the rest.
             src="$RUNNER_TEMP/src"
             git worktree add -q --detach "$src" "$REF"
           fi
@@ -151,26 +108,21 @@ jobs:
           for m in $DEPLOY; do
             cfg="mkdocs.$m.yml"
             if [ -n "$VERSION" ]; then
-              # INHERIT merges dicts deeply: only this mod's version changes, its name stays.
               cfg=".deploy-$m.yml"
               printf 'INHERIT: mkdocs.%s.yml\nextra:\n  mod_versions:\n    %s:\n      version: "%s"\n' \
                 "$m" "$m" "$VERSION" > "$cfg"
             fi
             [ -n "$REF" ] && mkdocs build --strict -q -f "$cfg" -d "$RUNNER_TEMP/ref-site"
-            # load_config, not a YAML read: it resolves INHERIT and the base's !!python tags.
             full=$(python -c "import sys; from mkdocs.config import load_config; \
               print(load_config(sys.argv[1])['extra']['mod_versions'][sys.argv[2]]['version'])" "$cfg" "$m")
             core=${full%%-*}
             v=$(cut -d. -f1-2 <<<"$core")
             if [ "$core" != "$full" ]; then
-              # 2.0.0-beta.2 -> 2.0-beta: one snapshot per pre-release line, never latest.
               tag=${full#*-}; v="$v-${tag%%.*}"
               echo "$m -> $m/$v (pre-release, latest stays where it is)"
               mike deploy -F "$cfg" --deploy-prefix "$m" -m "deploy $m $full from ${REF:-$GITHUB_SHA}" "$v"
               continue
             fi
-            # latest only moves forward, and only among releases: documenting an older minor, or a
-            # beta, redeploys it alone.
             deployed=$(git show "gh-pages:$m/versions.json" 2>/dev/null | jq -r '.[].version' | grep -v -- - || true)
             top=$(printf '%s\n' $deployed "$v" | sort -V | tail -1)
             if [ "$v" = "$top" ]; then
@@ -197,7 +149,6 @@ jobs:
           for e in *; do
             case "$e" in .git|.nojekyll) continue ;; esac
             if [[ " $MODS " == *" $e "* ]]; then
-              # A prefix mike never deployed keeps what it has, so its URL is not left empty.
               [ -f "$e/versions.json" ] || continue
               keep=$(jq -r '.[] | .version, .aliases[]' "$e/versions.json"; printf 'versions.json\nindex.html\n')
               for x in "$e"/*; do
@@ -207,7 +158,6 @@ jobs:
               git rm -rq "$e"
             fi
           done
-          # After the pruning: the landing also writes each mod's logo into <mod>/assets/.
           cp -r "$RUNNER_TEMP/site/mkdocs.landing.yml/." .
           touch .nojekyll
           git add -A .

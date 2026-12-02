@@ -1,14 +1,5 @@
 name: Modrinth watch
 
-# Once a day: does every section still describe its mod's default branch (main/master)? The wiki
-# follows main, not Modrinth (#142). For each mod that does not, one open issue titled
-# "Wiki desfasada: <mod>", kept up to date with the numbers; when the pages catch up, the issue is
-# closed. Mods without a `repo` in mkdocs.base.yml are not watched. See tools/check_mod_versions.py.
-#
-# The mod repos are private, so github.token cannot read them: the MOD_REPOS_TOKEN secret is a
-# fine-grained token with Contents: read on them. A mod that cannot be read fails the run (red), but
-# the issues of the others are still updated.
-
 on:
   schedule:
     - cron: "17 9 * * *"
@@ -43,7 +34,6 @@ jobs:
             title="Wiki desfasada: $name"
             n=$(jq -r --arg t "$title" '.[] | select(.title == $t) | .number' <<<"$open" | head -1)
             if [ "$state" = current ]; then
-              # The pages caught up: an issue still open for this mod is done.
               [ -n "$n" ] && gh issue close "$n" --reason completed \
                 --comment "La sección ya describe la versión de la rama por defecto del mod."
               continue

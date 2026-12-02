@@ -1,13 +1,3 @@
-// Renders every ```mermaid fence in docs/ to docs/assets/diagrams/<sha1>.svg, once, so readers do
-// not have to download a 3.4 MB renderer to look at a flowchart. hooks/prerender_mermaid.py inlines
-// the result at build time and falls back to browser rendering for anything not rendered yet.
-//
-//   npm install --no-save @mermaid-js/mermaid-cli
-//   node tools/render-diagrams.mjs
-//
-// Only missing hashes are rendered, so re-running it after editing one diagram costs one render.
-// Pass --prune to also delete SVGs no diagram points at any more.
-
 import { createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
 import { mkdirSync, readFileSync, readdirSync, writeFileSync, existsSync, unlinkSync, rmSync } from "node:fs";
@@ -21,14 +11,6 @@ const tmp = join(root, ".diagram-tmp");
 
 const FENCE = /^```mermaid\n([\s\S]*?)^```/gm;
 
-/**
- * The text is set in Inter, the site's own font, so the label boxes are measured at render time in the
- * font the reader sees them in; measured in Mermaid's default font they clipped the last letter.
- *
- * Mermaid is told to paint with Material's own CSS variables, which is what Material's runtime does
- * too. The SVG therefore carries `var(--md-mermaid-*)` rather than baked colours, so an inlined
- * diagram still follows the light/dark toggle instead of freezing on the theme it was rendered in.
- */
 const THEME_CSS = `
 #my-svg, #my-svg .label, #my-svg .nodeLabel, #my-svg .edgeLabel, #my-svg foreignObject * {
   font-family: Inter, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
@@ -61,7 +43,6 @@ function walk(dir) {
 mkdirSync(outDir, { recursive: true });
 mkdirSync(tmp, { recursive: true });
 writeFileSync(join(tmp, "theme.css"), THEME_CSS);
-// Mermaid sizes each label box by measuring the text in its configured font, not in the CSS above.
 const FONT = 'Inter, "Segoe UI", Roboto, Helvetica, Arial, sans-serif';
 writeFileSync(join(tmp, "config.json"), JSON.stringify({ fontFamily: FONT, themeVariables: { fontFamily: FONT } }));
 
@@ -70,8 +51,6 @@ let rendered = 0;
 let skipped = 0;
 
 for (const file of walk(docs)) {
-	// MkDocs normaliza los finales de linea antes de que el hook vea el markdown, asi que un archivo
-	// con CRLF hashea distinto aca que alla y su diagrama quedaba sin renderizar para siempre.
 	const text = readFileSync(file, "utf8").replace(/\r\n/g, "\n");
 	for (const match of text.matchAll(FENCE)) {
 		const source = match[1].trim();
@@ -85,8 +64,6 @@ for (const file of walk(docs)) {
 		const input = join(tmp, `${digest}.mmd`);
 		writeFileSync(input, source + "\n");
 		console.log(`rendering ${digest}  <- ${relative(root, file)}`);
-		// MMDC_PUPPETEER_CONFIG: a puppeteer config for mmdc's -p, e.g. to point it at an installed
-		// Chromium or run it without the sandbox in a container.
 		const puppeteer = process.env.MMDC_PUPPETEER_CONFIG ? ["-p", process.env.MMDC_PUPPETEER_CONFIG] : [];
 		execFileSync("npx", ["--no-install", "mmdc", "-i", input, "-o", target, ...puppeteer,
 			"--cssFile", join(tmp, "theme.css"), "--configFile", join(tmp, "config.json"), "--backgroundColor", "transparent", "--quiet"],

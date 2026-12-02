@@ -5,8 +5,6 @@ site_url: https://manucruzleiva.github.io/mod-wiki/poketrades/
 extra:
   wiki_site: poketrades
 
-# Todo lo que no es de este mod queda afuera, salvo lo compartido. Los links a paginas de otro sitio
-# los reescribe hooks/cross_site_links.py.
 exclude_docs: |
   /*
   !/poketrades/
