@@ -1,25 +1,3 @@
-"""Keep the wiki describing what each mod actually ships.
-
-`extra.mod_versions` in mkdocs.base.yml says which version of a mod its section documents. The wiki
-went wrong twice the same way: the number was bumped and the pages were not rewritten, so a section
-said 3.0.0 and described 2.5.4. This script is the guard on both ends:
-
-    bumps <base> <head>   fails when a mod's version changes between two commits and nothing under
-                          docs/<mod>/ does. Run by checks.yml on every pull request and push.
-    main                  compares every documented version with the mod_version on the default
-                          branch of the mod's repo (`repo` in mod_versions; the wiki follows main,
-                          not Modrinth) and prints one tab-separated line per mod it could check:
-                          stale    <mod>  <name>  <documented>  <main>  <repo>
-                          current  <mod>  <name>
-                          Run daily by modrinth-watch.yml, which keeps one issue per stale mod. A
-                          mod it could not read prints an error instead and fails the run; its
-                          issue stays as is. Needs GH_TOKEN able to read the (private) mod repos.
-
-Standard library only, so the workflows need no pip install. mkdocs.base.yml is read with a regex,
-not a YAML loader: it carries !!python tags that only MkDocs resolves, and the mod_versions block is
-one flow mapping per line, which is what this reads.
-"""
-
 import os
 import re
 import subprocess
@@ -79,7 +57,6 @@ def key(version: str) -> tuple[int, ...]:
 
 
 def main_version(repo: str, token: str) -> str | None:
-    # No `ref`: the contents API answers from the repo's default branch, main or master alike.
     req = urllib.request.Request(
         f"https://api.github.com/repos/{OWNER}/{repo}/contents/gradle.properties",
         headers={"Accept": "application/vnd.github.raw+json", "Authorization": f"Bearer {token}",
@@ -102,7 +79,6 @@ def main_branch() -> int:
         try:
             latest = main_version(repo, token)
         except urllib.error.HTTPError as e:
-            # 404 here is almost always the token: the mod repos are private.
             print(f"::error::{mod}: GitHub answered {e.code} for {OWNER}/{repo}", file=sys.stderr)
             missed.append(mod)
             continue
@@ -117,7 +93,6 @@ def main_branch() -> int:
             print("\t".join(["stale", mod, entry.get("name", mod), documented, latest, repo]))
         else:
             print("\t".join(["current", mod, entry.get("name", mod)]))
-    # A mod that could not be checked fails the run, so it never goes quiet the way #142 did.
     return 1 if missed else 0
 
 
@@ -126,4 +101,4 @@ if __name__ == "__main__":
         sys.exit(bumps(sys.argv[2], sys.argv[3]))
     if sys.argv[1:] == ["main"]:
         sys.exit(main_branch())
-    sys.exit(__doc__)
+    sys.exit("usage: check_mod_versions.py bumps <base> <head> | main")

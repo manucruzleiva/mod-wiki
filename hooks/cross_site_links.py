@@ -1,30 +1,7 @@
-"""Keep links between the wiki's sub-sites working, while authors write plain relative links.
-
-Each mod builds as its own site (mkdocs.<mod>.yml) and the landing pages as another
-(mkdocs.landing.yml). All of them keep `docs_dir: docs` and drop what is not theirs with
-`exclude_docs`, so `../nuzlocke/commands.md` written in a Routes page points at a file that exists
-on disk but is not in the Routes build. MkDocs only logs that at INFO, so `--strict` stays green and
-the link ships as a 404.
-
-So this hook rewrites exactly those links — the target exists under docs/ but is excluded from this
-build — into the absolute URL of the site that does publish it:
-
-    <wiki.url><mod>/<wiki.alias>/<page>     a page or file under a mod's folder
-    <wiki.url><page>                        anything else, which is the landing site
-
-Authors keep writing `[x](../nuzlocke/commands.md)`, a config without `extra.wiki_site` is left
-untouched, and the URL layout lives in `extra.wiki` and nowhere else.
-
-A mod site also gets an `index.html` at its root: docs/index.md belongs to the landing, so without it
-`<mod>/<version>/` itself would be a 404 and the mod's home sits one folder down at `<mod>/`.
-"""
-
 import posixpath
 import re
 from pathlib import Path
 
-# The target of an inline link or image: `](target)` or `](target "title")`. Matching from the
-# closing bracket means a logo wrapped in a link, `[![](logo.png)](index.md)`, has both rewritten.
 LINK = re.compile(r'\]\(([^)\s]+)((?:\s+"[^"]*")?)\)')
 
 LANDING = "landing"
@@ -65,7 +42,6 @@ def on_page_markdown(markdown, page, config, files, **kwargs):
         in_build = files.get_file_from_path(uri)
         if in_build is not None and not in_build.inclusion.is_excluded():
             return match.group(0)
-        # A target that does not exist at all stays as written, so MkDocs reports it as usual.
         if not (docs_dir / uri).is_file():
             return match.group(0)
         url = _url_for(uri, config) + (f"#{fragment}" if fragment else "")

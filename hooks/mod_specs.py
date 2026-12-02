@@ -1,20 +1,3 @@
-"""Draw every mod's spec card from one place: `extra.mod_specs` in mkdocs.base.yml.
-
-The same facts (Minecraft version, Cobblemon range, which side, what else to install) used to be
-written by hand four times per mod: hero badges, the "Get it" table, the landing chips, and pages
-that disagreed with all three. Now a page carries a marker and this hook swaps it for markdown:
-
-    <!-- mod-badges -->          the badge row of a mod's hero
-    <!-- mod-spec -->            the "Get it" table of a mod's index
-    <!-- mod-chips:<mod> -->     the chips of one row of the landing's mod list
-    <!-- mod-tags:<mod> -->      that row's `data-tags`, which the landing's filter buttons read
-    <!-- mod-compat -->          the landing's compatibility table, one row per mod
-
-The mod of a page is its folder under docs/, as in overrides/main.html. Links are written relative to
-the page, so hooks/cross_site_links.py (which runs after this one) still rewrites the ones that leave
-the site. A marker for a mod without a spec is a build error, not a silent gap.
-"""
-
 import posixpath
 
 MODRINTH = "https://modrinth.com/mod/"
@@ -70,7 +53,6 @@ def _badges(mod: str, config) -> str:
 
 def _card(mod: str, config, page) -> str:
     spec, version = _spec(mod, config)
-    # A mod with no Modrinth project yet is unreleased, and its card has no "Download" row anyway.
     download = ""
     if version.get("modrinth"):
         download = f"[Modrinth]({MODRINTH}{version['modrinth']})"
