@@ -45,7 +45,9 @@ own record of who beat whom, and from then on for good. Everyone who has not bea
 battle. When the battle ends, the trainer tells you its right-click trades now.
 
 A trainer carries offers when a trader named `rct/<trainer id>` is loaded, for example
-`data/cobblemon_poketrades/poketrades/traders/rct/leader_brock.json`. Every copy of that trainer
+`data/cobblemon_poketrades/poketrades/traders/rct/leader_brock_019e.json`. The trainer id is the
+file name under `data/rctmod/trainers/` in RCT's jar, suffix included: `leader_brock` alone matches no
+trainer, and its trader stays unused. Every copy of that trainer
 offers the same, and each player takes each offer once.
 
 ## Offers
