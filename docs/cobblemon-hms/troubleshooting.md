@@ -28,6 +28,12 @@ It only fires when the server's activation mode is **Keybind**. Its default is *
 also use). No side button, or another mod uses it? Rebind **Activate HM** in Controls → Cobblemon
 HMs. A key shown in red there is shared with another action, and on Fabric only one of them works.
 
+## A quick click does nothing
+
+Before 4.6.22 a click shorter than one game tick (fast clicking, low frame rate) could be lost, and
+the next click on a block or a Pokémon did nothing. Update: every click now counts, and a short tap
+of the Activate HM key fires too. Holding the button still fires once.
+
 ## A Pokémon does not offer an HM
 
 By default it has to have **learned the move**: one of its four, or one it learned and swapped out.
@@ -40,6 +46,17 @@ be enabled on the server.
 Its **friendship ran out**. HMs cost a Pokémon fullness, and once it is empty each point it cannot
 pay costs it friendship; at 0 friendship it refuses. Feed it berries (right-click it with any berry)
 and raise its friendship again. See [Keeping it fed](pokemon.md#keeping-it-fed).
+
+## Outrage or Calm Mind says "busy" in a battle with Refuse in battle off
+
+Fixed in 4.6.8. With the switch off they now work in a Cobblemon battle or an Action Combat fight;
+only an evolving Pokémon or one being caught still counts as busy. See
+[Configuration](configuration.md).
+
+## Catching a Trainer Ditto kicked me out of the world
+
+Fixed in 4.6.7 ("Internal Exception: EncoderException", mostly on NeoForge and on servers). The
+caught Ditto is still an ordinary, non-shiny Ditto.
 
 ## There is no Config button on NeoForge
 
