@@ -802,7 +802,7 @@
               
               <article class="md-content__inner md-typeset">
                 
-    <p class="wiki-mod-version" data-modrinth="qkkteeJr" data-version="2.0.0">Documented against Tree Carve 2.0.0</p>
+    <p class="wiki-mod-version" data-modrinth="qkkteeJr" data-version="2.0.25">Documented against Tree Carve 2.0.25</p>
   
                   
 
@@ -841,8 +841,11 @@
 </tr>
 </tbody>
 </table>
-<p>Settings are saved to <code>config/tree_carve.json</code>. If the file cannot be read, it is left untouched and
-the server runs on the defaults until you fix it and run <code>/treecarve reload</code>.</p>
+<p>Settings are saved to <code>config/tree_carve.json</code>. Reading the file is all or nothing: if it is not valid
+JSON, or any value is wrong or of the wrong type, nothing changes, the file is left untouched and the
+log (and the reply to <code>/treecarve reload</code>) says the settings in force are kept. Fix it and run
+<code>/treecarve reload</code>. A good file is applied on top of the defaults, so a key you delete from it goes
+back to its default.</p>
 <h3 id="what-can-be-carved">What can be carved<a class="headerlink" href="#what-can-be-carved" title="Permanent link">&para;</a></h3>
 <table>
 <thead>
