@@ -25,6 +25,7 @@ the server runs on the defaults until you fix it and run `/treecarve reload`.
 | `carveOnAnyWood` | `false` | Anything an axe mines can be carved. |
 | `axeStrips` | `true` | Stripping a carved log with an axe takes the message with the bark. |
 | `allowEditOthers` | `false` | Anyone may rewrite a carving somebody else cut. Off, only the author and operators can. An axe removes any carving either way. |
+| `adventureRules` | `true` | Players who may not change blocks (adventure, spectator) can neither carve nor erase a carving, like vanilla. The action bar tells them why. Off, they carve like anyone else. |
 
 !!! warning "Some of these cannot be undone with an axe"
 
