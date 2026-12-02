@@ -1106,12 +1106,6 @@ standing from before 5.0.0 uses the <code>expert</code> values.</p>
 </tr>
 <tr>
 <td></td>
-<td><code>chance</code></td>
-<td>0..1</td>
-<td>Chance per re-roll. <em>Default 0.05.</em></td>
-</tr>
-<tr>
-<td></td>
 <td><code>tm</code></td>
 <td>true/false</td>
 <td>TM moves may be taught. <em>Default on.</em></td>
@@ -1127,6 +1121,36 @@ standing from before 5.0.0 uses the <code>expert</code> values.</p>
 <td><code>egg</code></td>
 <td>true/false</td>
 <td>Egg moves may be taught. <em>Default on.</em></td>
+</tr>
+<tr>
+<td></td>
+<td><code>legacy</code></td>
+<td>true/false</td>
+<td>Legacy moves may be taught. <em>Default on.</em></td>
+</tr>
+<tr>
+<td></td>
+<td><code>tm_one_in</code></td>
+<td>1–100000</td>
+<td>One TM lesson try in N re-rolls. <em>Default 250.</em></td>
+</tr>
+<tr>
+<td></td>
+<td><code>tutor_one_in</code></td>
+<td>1–100000</td>
+<td>One tutor lesson try in N re-rolls. <em>Default 333.</em></td>
+</tr>
+<tr>
+<td></td>
+<td><code>egg_one_in</code></td>
+<td>1–100000</td>
+<td>One egg lesson try in N re-rolls. <em>Default 333.</em></td>
+</tr>
+<tr>
+<td></td>
+<td><code>legacy_one_in</code></td>
+<td>1–100000</td>
+<td>One legacy lesson try in N re-rolls. <em>Default 5000.</em></td>
 </tr>
 <tr>
 <td><code>alphaboost</code></td>
@@ -1361,7 +1385,7 @@ on NeoForge via the <strong>Config</strong> button in the mods list. Its pages:<
 </tr>
 <tr>
 <td><strong>Interactions</strong></td>
-<td>Washing, playing fetch (each with its "blocked in battle" switch), and party move teaching (chance, and TM / tutor / egg moves)</td>
+<td>Washing, playing fetch (each with its "blocked in battle" switch), and party move teaching (a toggle and a "one in N" chance for TM, tutor, egg and legacy moves)</td>
 </tr>
 <tr>
 <td><strong>Baskets</strong></td>
@@ -1420,7 +1444,7 @@ until it is fixed: settings changed in the meantime last until the server stops.
 </tbody>
 </table>
 <p>Seat counts are <strong>fixed per tier</strong> and not configurable. Elsewhere: re-roll cooldown <strong>5 s</strong>
-(per-table <em>and</em> per-player), party TM cross-teach <strong>5%</strong>, full-table shiny multiplier <strong>×2</strong>, wash
+(per-table <em>and</em> per-player), party move teaching one in <strong>250</strong> (TM), <strong>333</strong> (tutor, egg) and <strong>5000</strong> (legacy) re-rolls, full-table shiny multiplier <strong>×2</strong>, wash
 and play cooldowns <strong>3 s</strong> each (per Pokémon), party deploy <strong>4–7 blocks</strong>, Alpha Basket <strong>10%</strong>
 alphas at <strong>50%</strong> of the batch.</p>
 <h3 id="picnic-without-the-spawn-manipulation">Picnic without the spawn manipulation<a class="headerlink" href="#picnic-without-the-spawn-manipulation" title="Permanent link">&para;</a></h3>

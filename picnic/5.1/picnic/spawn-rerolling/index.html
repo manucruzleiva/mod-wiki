@@ -1088,14 +1088,58 @@ enforced <strong>both per-table and per-player</strong> — whichever is still c
 you can't dodge it by hopping between tables. A blocked attempt shows a short <strong>actionbar countdown</strong>
 and costs no bread. Change it with <code>/picnic config reroll cooldown &lt;seconds&gt;</code> (0 disables the wait).</p>
 <h2 id="party-move-teaching">Party move teaching<a class="headerlink" href="#party-move-teaching" title="Permanent link">&para;</a></h2>
-<p>Every re-roll has a small chance (<strong>5%</strong> by default) that one of <strong>your party Pokémon teaches another
-party member</strong> one of its moves — a little picnic bonding. The teacher can pass on any move it has
-learned, in its battle four or benched. The student only takes a <strong>TM, tutor or egg move</strong> that is in
-its own learnset and that it hasn't learned yet, so it never gains an illegal move; if all four slots
-are full, one move is swapped out.</p>
-<p>Tune it with <code>/picnic config tmteach chance &lt;0..1&gt;</code>, pick which kinds can be taught with
-<code>/picnic config tmteach tm|tutor|egg &lt;true|false&gt;</code> (all three on by default), or switch it off with
-<code>/picnic config tmteach enabled false</code>.</p>
+<p>After every re-roll on an Advanced or Expert table there is a small chance that one of <strong>your party
+Pokémon teaches another party member</strong> one of its moves, a little picnic bonding. The teacher can pass
+on any move it has learned, in its battle four or benched. The student only takes a <strong>TM, tutor, egg or
+legacy move</strong> that is in its own learnset and that it hasn't learned yet, so it never gains an illegal
+move. The new move goes to the student's <strong>benched moves</strong>; its battle four never changes.</p>
+<p>Each kind rolls its own chance, and at most one move is taught per re-roll. When several kinds hit at
+once, the rarest kind that has a legal lesson wins: legacy, then egg, then tutor, then TM.</p>
+<table>
+<thead>
+<tr>
+<th>Kind</th>
+<th>Toggle</th>
+<th>Chance setting</th>
+<th>Default</th>
+<th>Range</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TM</td>
+<td><code>tm</code></td>
+<td><code>tm_one_in</code></td>
+<td>one in <strong>250</strong> re-rolls (0.4 %)</td>
+<td>1–100000</td>
+</tr>
+<tr>
+<td>Tutor</td>
+<td><code>tutor</code></td>
+<td><code>tutor_one_in</code></td>
+<td>one in <strong>333</strong> (0.3 %)</td>
+<td>1–100000</td>
+</tr>
+<tr>
+<td>Egg</td>
+<td><code>egg</code></td>
+<td><code>egg_one_in</code></td>
+<td>one in <strong>333</strong> (0.3 %)</td>
+<td>1–100000</td>
+</tr>
+<tr>
+<td>Legacy</td>
+<td><code>legacy</code></td>
+<td><code>legacy_one_in</code></td>
+<td>one in <strong>5000</strong> (0.02 %)</td>
+<td>1–100000</td>
+</tr>
+</tbody>
+</table>
+<p>Together that is about 1 % per re-roll. Change a chance with <code>/picnic config tmteach tm_one_in 100</code>,
+turn a kind off with <code>/picnic config tmteach legacy false</code> (all four on by default), or switch the whole
+feature off with <code>/picnic config tmteach enabled false</code>. Values outside the range are clamped and a
+warning goes to the server log. <code>/picnic config tmteach reset</code> restores all of the above.</p>
 <h2 id="snack-bias">Snack bias<a class="headerlink" href="#snack-bias" title="Permanent link">&para;</a></h2>
 <p>If a <strong>seasoned <code>poke_snack</code></strong> is nearby when you re-roll, the spawn <strong>respects that snack's spawn
 influence</strong> (so you can bias toward what the snack attracts) and <strong>consumes one bite</strong> of the closest
