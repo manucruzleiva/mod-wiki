@@ -117,15 +117,26 @@ and costs no bread. Change it with `/picnic config reroll cooldown <seconds>` (0
 
 ## Party move teaching
 
-Every re-roll has a small chance (**5%** by default) that one of **your party Pokémon teaches another
-party member** one of its moves — a little picnic bonding. The teacher can pass on any move it has
-learned, in its battle four or benched. The student only takes a **TM, tutor or egg move** that is in
-its own learnset and that it hasn't learned yet, so it never gains an illegal move; if all four slots
-are full, one move is swapped out.
+After every re-roll on an Advanced or Expert table there is a small chance that one of **your party
+Pokémon teaches another party member** one of its moves, a little picnic bonding. The teacher can pass
+on any move it has learned, in its battle four or benched. The student only takes a **TM, tutor, egg or
+legacy move** that is in its own learnset and that it hasn't learned yet, so it never gains an illegal
+move. The new move goes to the student's **benched moves**; its battle four never changes.
 
-Tune it with `/picnic config tmteach chance <0..1>`, pick which kinds can be taught with
-`/picnic config tmteach tm|tutor|egg <true|false>` (all three on by default), or switch it off with
-`/picnic config tmteach enabled false`.
+Each kind rolls its own chance, and at most one move is taught per re-roll. When several kinds hit at
+once, the rarest kind that has a legal lesson wins: legacy, then egg, then tutor, then TM.
+
+| Kind | Toggle | Chance setting | Default | Range |
+|---|---|---|---|---|
+| TM | `tm` | `tm_one_in` | one in **250** re-rolls (0.4 %) | 1–100000 |
+| Tutor | `tutor` | `tutor_one_in` | one in **333** (0.3 %) | 1–100000 |
+| Egg | `egg` | `egg_one_in` | one in **333** (0.3 %) | 1–100000 |
+| Legacy | `legacy` | `legacy_one_in` | one in **5000** (0.02 %) | 1–100000 |
+
+Together that is about 1 % per re-roll. Change a chance with `/picnic config tmteach tm_one_in 100`,
+turn a kind off with `/picnic config tmteach legacy false` (all four on by default), or switch the whole
+feature off with `/picnic config tmteach enabled false`. Values outside the range are clamped and a
+warning goes to the server log. `/picnic config tmteach reset` restores all of the above.
 
 ## Snack bias
 
