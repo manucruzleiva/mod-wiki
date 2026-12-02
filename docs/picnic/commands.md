@@ -59,10 +59,14 @@ standing from before 5.0.0 uses the `expert` values.
 | `platforms` | `enabled` | true/false | A re-roll may spawn on [any floor you built](spawn-rerolling.md#built-platforms) (planks, quartz, concrete…), not only natural ground. *Default off.* |
 | `snackbias` | `enabled` | true/false | A re-roll borrows the spawn influences of a nearby seasoned poke-snack. *Default off.* |
 | `tmteach` | `enabled` | true/false | [Party move teaching](spawn-rerolling.md#party-move-teaching) on a re-roll. *Default on.* |
-| | `chance` | 0..1 | Chance per re-roll. *Default 0.05.* |
 | | `tm` | true/false | TM moves may be taught. *Default on.* |
 | | `tutor` | true/false | Tutor moves may be taught. *Default on.* |
 | | `egg` | true/false | Egg moves may be taught. *Default on.* |
+| | `legacy` | true/false | Legacy moves may be taught. *Default on.* |
+| | `tm_one_in` | 1–100000 | One TM lesson try in N re-rolls. *Default 250.* |
+| | `tutor_one_in` | 1–100000 | One tutor lesson try in N re-rolls. *Default 333.* |
+| | `egg_one_in` | 1–100000 | One egg lesson try in N re-rolls. *Default 333.* |
+| | `legacy_one_in` | 1–100000 | One legacy lesson try in N re-rolls. *Default 5000.* |
 | `alphaboost` | `enabled` | true/false | The [Alpha Basket](picnic-tables.md#the-special-baskets). Off: a table with one re-rolls normally. *Default on.* |
 | | `chance` | 0..1 | Chance each Pokémon of an Alpha Basket re-roll is an alpha. *Default 0.10.* |
 | | `batch` | 1–100 | Percent of the batch an Alpha Basket re-roll still spawns. *Default 50.* |
@@ -145,7 +149,7 @@ on NeoForge via the **Config** button in the mods list. Its pages:
 | **General** | Re-roll switch and cooldown, light level, party deploy and its distances, flier lift and leash, spawn clearance, re-roll log, action distance |
 | **Tiers** | Spawn cap, fuel cost and **re-roll radius** for Basic, Advanced and Expert |
 | **Shiny Aura** | The aura switch and the full-table multiplier, with the ladder it works out to |
-| **Interactions** | Washing, playing fetch (each with its "blocked in battle" switch), and party move teaching (chance, and TM / tutor / egg moves) |
+| **Interactions** | Washing, playing fetch (each with its "blocked in battle" switch), and party move teaching (a toggle and a "one in N" chance for TM, tutor, egg and legacy moves) |
 | **Baskets** | The Combat Basket (switch, blocked in battle, level match, level gap), the Alpha Basket (switch, chance, batch), the dimension hazards and REI colour grouping |
 | **Protection & seating** | What a re-roll keeps (shiny, legendary, mythical, Ultra Beast, alpha) per rung, snack bias, built platforms, and mobs fleeing a seated table |
 
@@ -175,7 +179,7 @@ until it is fixed: settings changed in the meantime last until the server stops.
 | Expert | 12 | 3 | 64 | 4 |
 
 Seat counts are **fixed per tier** and not configurable. Elsewhere: re-roll cooldown **5 s**
-(per-table *and* per-player), party TM cross-teach **5%**, full-table shiny multiplier **×2**, wash
+(per-table *and* per-player), party move teaching one in **250** (TM), **333** (tutor, egg) and **5000** (legacy) re-rolls, full-table shiny multiplier **×2**, wash
 and play cooldowns **3 s** each (per Pokémon), party deploy **4–7 blocks**, Alpha Basket **10%**
 alphas at **50%** of the batch.
 
