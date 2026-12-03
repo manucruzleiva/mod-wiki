@@ -1032,7 +1032,7 @@
               
               <article class="md-content__inner md-typeset">
                 
-    <p class="wiki-mod-version" data-modrinth="PfmV1XPQ" data-version="2.0.228">Documented against Routes 2.0.228</p>
+    <p class="wiki-mod-version" data-modrinth="PfmV1XPQ" data-version="2.0.229">Documented against Routes 2.0.229</p>
   
                   
 
@@ -1399,6 +1399,11 @@ or wall. Random rolls one of twelve per route: every fence but mangrove and cher
 <td>Roads sharing ground agree on its height</td>
 <td>on</td>
 <td>where roads run together into a fork, over the same strip or side by side, that ground is laid at the lowest of their heights and a road beside another comes down to meet it by half a block per block, so there are no walls between them. Off, each road keeps its own height and the last one drawn wins</td>
+</tr>
+<tr>
+<td>Roads lowered by a neighbour ramp back without a wall</td>
+<td>on</td>
+<td>a road shares ground only with a road at most 4 blocks below it, and wherever it is laid lower to share ground it ramps back to its own height in half-block steps, a block at most from one block to the next, instead of letting go in one step and leaving a wall with a ladder. Off: a road far below pulls it down up to 4 blocks and lets go at 8 blocks, as before. On chunks generated from then on (<code>route_shared_ground_ramps</code>, Routes 2.0.229)</td>
 </tr>
 <tr>
 <td>No road scraps inside towns</td>
