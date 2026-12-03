@@ -53,7 +53,10 @@ habitat's reach overlaps the table's radius, the re-roll looks for spawns inside
 pool (in its current phase) is what comes back: handy for hunting a Pokémon that is rare everywhere
 else. Habitats that run their own spawner (the "activated" kind) are left out, since they block every
 other spawner around them. A habitat buried deep underground, too far below the ground for its reach to
-get there, is left out too, and the re-roll spreads around the table as usual.
+get there, is left out too, and the re-roll spreads around the table as usual. When a habitat's
+patch is already full (Cobblemon keeps Pokémon a few blocks apart, so a small patch fills up after a
+handful), the re-roll stops aiming at it for that roll and fills the rest of the order around the
+table, so a roll next to a habitat still brings back the full count.
 
 ![A re-roll next to a habitat](assets/store/gif-habitat-reroll.gif)
 
