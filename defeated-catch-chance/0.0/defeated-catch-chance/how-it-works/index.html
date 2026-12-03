@@ -830,7 +830,7 @@
               
               <article class="md-content__inner md-typeset">
                 
-    <p class="wiki-mod-version">Documented against Cobblemon Defeated Catch Chance 0.0.7</p>
+    <p class="wiki-mod-version">Documented against Cobblemon Defeated Catch Chance 0.0.16</p>
   
                   
 
@@ -857,13 +857,17 @@ Pokémon's HP (not only its body's) every second. The countdown is not touched b
 <p>The window opens for wild Pokémon beaten in a battle that a player won. A Pokémon that was never
 in a battle with a player is left to Cobblemon as usual.</p>
 </div>
+<p>The window opens however the battle began, even one started in the same tick the wild appeared (a
+spawn-and-battle command or another mod), and on a server it does not depend on other players: a long
+battle keeps its window when someone else starts a wild battle meanwhile.</p>
 <h2 id="why-it-is-easy-to-catch">Why it is easy to catch<a class="headerlink" href="#why-it-is-easy-to-catch" title="Permanent link">&para;</a></h2>
 <p>The window puts the Pokémon to <strong>sleep</strong> (the status, not just the pose) and pins it at <strong>1 HP</strong>.
 Cobblemon's capture formula reads exactly those two things, so a downed Pokémon is as easy to catch as
 the formula allows. Your ball, your Pokémon's level and the Pokémon's catch rate still count as always.</p>
 <h2 id="catching-it">Catching it<a class="headerlink" href="#catching-it" title="Permanent link">&para;</a></h2>
 <p>Throw any Poké Ball. A successful catch ends the window and the Pokémon goes to your party or PC through
-Cobblemon's normal capture flow.</p>
+Cobblemon's normal capture flow. The caught Pokémon's old body is let go at once, so your next battles
+(wild, NPC or PvP) start as usual. A capture that is aborted keeps the Pokémon down in its window.</p>
 <h2 id="a-missed-ball">A missed ball<a class="headerlink" href="#a-missed-ball" title="Permanent link">&para;</a></h2>
 <p>With the flee on (it is by default), a ball that fails changes what happens next:</p>
 <ol>
