@@ -91,6 +91,9 @@ once the time is up it is fully wild again. Over open sea this is what keeps a r
 of sight before you get a look at it. Set the time with `/picnic config reroll flierleash` (0 lets them
 roam at once).
 
+Only lifted fliers get this. A Pokémon that spawns on the ground always spawns inside the radius,
+but nothing holds it there afterwards: it wanders off like any wild Pokémon.
+
 **It doesn't change your odds.** Lifting happens *after* the spawn is decided. Which Pokémon appear,
 and how often, is Cobblemon's call alone — its spawn pool, the biome, the light, and any `poke_snack`
 influence in range. Nothing is added, removed or re-rolled, so a shiny hunt runs at exactly the rate
