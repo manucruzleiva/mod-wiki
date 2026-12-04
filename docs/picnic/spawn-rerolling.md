@@ -64,7 +64,8 @@ table, so a roll next to a habitat still brings back the full count.
 
 Cobblemon only spawns most wild Pokémon on **natural ground**: grass, dirt, stone, sand. A table on a
 deck of planks, a quartz tower or a concrete floor has nowhere to put them, and the table says so,
-naming the ground that does work.
+naming the ground that does work. A cave under the deck doesn't count either: while you stand on the
+surface, the re-roll never puts Pokémon under solid ground, out of sight below your feet.
 
 Turn on `/picnic config platforms enabled true` and a re-roll spawns on **any floor**. Which Pokémon
 come is unchanged: the biome under you, the time of day, the light and the height still decide. Only
