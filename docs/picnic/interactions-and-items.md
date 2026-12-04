@@ -47,7 +47,7 @@ ground). Action Combat (0.1.48 or later) is optional: without it only Cobblemon 
 
 Operators can lift the block: `/picnic config wash blockinbattle false` and
 `/picnic config play blockinbattle false` (Play covers the Fetchball too). *Default on.* Off, that
-action works during a battle as it did before 5.1.1.
+action works during a battle as it did in 5.0.0.
 
 ### One Pokémon at a time
 

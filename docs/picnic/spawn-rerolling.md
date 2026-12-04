@@ -145,6 +145,10 @@ turn a kind off with `/picnic config tmteach legacy false` (all four on by defau
 feature off with `/picnic config tmteach enabled false`. Values outside the range are clamped and a
 warning goes to the server log. `/picnic config tmteach reset` restores all of the above.
 
+Up to 5.0.0 one shared chance set this (`/picnic config tmteach chance`, 5 % by default). Since 6.0.0
+that setting is gone: an old value in the config file is ignored, it is dropped on the next save, and
+the per-kind chances above apply.
+
 ## Snack bias
 
 If a **seasoned `poke_snack`** is nearby when you re-roll, the spawn **respects that snack's spawn

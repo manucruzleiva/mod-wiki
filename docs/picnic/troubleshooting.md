@@ -9,7 +9,7 @@ Picnic needs **Cobblemon 1.8.0 or newer**. Install or update Cobblemon; nothing 
 
 ## A re-roll cleared the area but spawned nothing
 
-The table tells you which of two things went wrong:
+The table tells you what went wrong:
 
 - **"…nothing spawns on built ground."** You're on a built floor: planks, bricks, quartz,
   concrete, glass, wool. Cobblemon only spawns on natural ground (grass, dirt, stone, sand). Put down
@@ -17,14 +17,15 @@ The table tells you which of two things went wrong:
   `/picnic config platforms enabled true`.
 - **"…there was nowhere around here to spawn any."** There's no ground near your altitude inside the table's radius,
   for example a tiny platform over the void. Make the platform bigger, or widen the table's reach with
-  `/picnic config reroll radius <tier> <blocks>`. On Cobblemon 1.8.0, Picnic before 5.1.25 also said
+  `/picnic config reroll radius <tier> <blocks>`. On Cobblemon 1.8.0, Picnic 5.0.0 and older also said
   this on very flat ground (flat grass or a flat platform); update Picnic and it spawns there.
 - **"The area is still loading. Try again in a moment."** You just arrived (a teleport, a waystone, fast
   flight) and the Pokémon around you haven't loaded yet. Nothing was spent and nothing was despawned. Wait a
-  second or two and click again (5.1.4+).
+  second or two and click again (6.0.0+).
 
 Over an ocean or a river the message names the biome, because the biome decides which Pokémon can
-come at all. The bread is spent either way: the area was cleared, and that can't be undone.
+come at all. With the first two messages the bread is spent: the area was cleared, and that can't be
+undone.
 
 ## The table said it spawned Pokémon, but I can't see them
 
