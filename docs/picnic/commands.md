@@ -75,7 +75,7 @@ standing from before 5.0.0 uses the `expert` values.
 | `deploy` | `enabled` | true/false | Sitting down sends out your party. *Default on.* |
 | | `mindistance` | 0–32 | Closest a party member lands, in blocks. *Default 4.* |
 | | `maxdistance` | 0–32 | Furthest a party member lands. *Default 7.* Each Pokémon rolls its own distance in the band, and a max below the min is raised to it. |
-| `peaceful` | `enabled` | true/false | While someone is seated, hostile mobs **flee** the table. *Default on.* |
+| `peaceful` | `enabled` | true/false | While someone is seated at an Expert table, hostile mobs **flee** it. *Default on.* |
 | | `radius` | 0–128 | How far that reaches, in blocks. *Default 30.* |
 | `wash` | `enabled` | true/false | [Washing](interactions-and-items.md), from the wheel or with a Poke-sponge. *Default on.* |
 | | `friendship` | int | Friendship gained from a wash. |
@@ -94,11 +94,11 @@ standing from before 5.0.0 uses the `expert` values.
 | | `levelgap` | int | Level offset for summoned trainers. *Default 8.* |
 | `hazards` | `enabled` | true/false | What a table and its basket carry between dimensions — [burning, scorching, flooding and drifting](picnic-tables.md#where-each-table-can-go). Off, every table is plain furniture. *Default on.* |
 | `reigrouping` | `enabled` | true/false | With REI installed, folds each table wood, the coloured baskets and the benches into one expandable REI entry. Client-side: it groups your own game's REI list, applied on REI's next reload (F3+T). *Default on.* |
-| `table` | `light` | 0–15 | Light level emitted by the table. Placed tables follow a change within a second, no restart needed. |
+| `table` | `light` | 0–15 | Light level emitted by the table. Placed tables follow a change within a second, no restart needed. *Default 14.* |
 | | `actiondistance` | 0–512 | How close a table has to be for the table-gated actions. *Default 25.* |
 
 The five `protect…` settings are **opt-in** and granular: turn on only the rarities you want the
-re-roll to spare, on only the rungs you want. `peaceful` is **on by default**: sit at a table and
+re-roll to spare, on only the rungs you want. `peaceful` is **on by default**: sit at an Expert table and
 hostile mobs within `radius` blocks lose their target and run away, like a creeper fleeing a cat.
 At an Expert table no hostile can target a seated player from any distance, so one waiting just past
 `radius` cannot pick you again from there.
