@@ -9,7 +9,7 @@ and every road is signposted and named.
 flowchart TD
     S[🔍 Locate cities from the seed<br/>villages · modpack towns · gym entrances] --> P[🧠 Terrain-aware pathfinding<br/>prefers flat, inland ground]
     P -->|steep mountain in the way| T[⛏️ Bore a mineshaft tunnel<br/>~⅓ are dark caves — bring a torch!]
-    P -->|water in the way| W[🌊 Water crossing<br/>bridge deck or open lane between rock markers]
+    P -->|water in the way| W[🌊 Water crossing<br/>bridge deck or open lane between rocks, buoys or lighthouses]
     P --> B[🛤️ Build the road<br/>natural palette + lamp posts]
     T --> B
     W --> B
@@ -38,7 +38,8 @@ flowchart TD
   world builds the same roads whichever chunk generates first.
 - **Water crossings** — always on the surface. A river gets a plank bridge with its pillars dropped to
   the riverbed, in one wood from end to end; a longer stretch stays an open lane of water to swim or
-  sail, marked on both edges by natural rock markers, most of them lit, and the road meets it at the
+  sail, marked by rocks on both edges (or buoys or lighthouses, see [Configuration](configuration.md)),
+  most of them lit, and the road meets it at the
   shore's own height. The seabed is never touched, and a frozen lake keeps its ice. Water the planner
   could not see coming (a river carved later by Streams Reflowing, an aquifer pool) is crossed on a
   timber bridge at the banks' height, not left as a swim gap. With Streams Reflowing installed, roads

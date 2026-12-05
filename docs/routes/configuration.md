@@ -124,7 +124,11 @@ or wall. Random rolls one of twelve per route: every fence but mangrove and cher
 | Tunnel height | 8 | floor to ceiling. Taller tunnels leave a thinner roof in low hills |
 | Build bridges | on | off, a river becomes an open water lane and a dry gap is followed on the ground |
 | Bridges run straight across | on | a bridge over water runs straight from bank to bank however much the road winds; off, the crossing weaves with the road. A bridge over a dry gap weaves either way |
-| Water crossing width | 10 | the marked lane across a lake or sea. Its own number, not a multiple of the road: open water reads much wider than it is |
+| Water crossing width | 10 | the marked lane across a lake or sea. Its own number, not a multiple of the road: open water reads much wider than it is. Only used by the Pokémon markers |
+| Mark water routes | on | a route across open water is marked so you can follow it. Off, the water stays clean |
+| Water route markers | Pokémon | Pokémon: rocks sticking out of the water on both edges of the lane. Buoys: a line of red-and-white buoys beside the middle of the route. Lighthouses: small striped lighthouses, always lit. Every style marks the first and the last block of open water. Only water generated after the change is marked the new way; a world made before this setting keeps Pokémon (`route_water_style`, Routes 2.0.237) |
+| Buoy spacing | 12 | 4–32, blocks of route between two buoys |
+| Lighthouse spacing | 32 | 16–64, blocks of route between two lighthouses |
 | Steps at tunnel mouths | on | the ramp out of a tunnel starts with a stair off the tunnel floor, never a step of a block and a half |
 | Tunnels surface before a town | on | a road that would reach a town inside a tunnel comes up before the first building and enters on the surface, by the street, with its welcome sign. The ground under a town is never dug. Roads that already arrive on the surface keep their shape. **Fixed per world** |
 | Smooth diagonal road steps | on | a road climbing on the diagonal gets no step of a block and a half at its corners: that column is lifted half a block, unless it would leave a step of more than a block on its other side |
