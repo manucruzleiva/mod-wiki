@@ -1032,7 +1032,7 @@
               
               <article class="md-content__inner md-typeset">
                 
-    <p class="wiki-mod-version" data-modrinth="PfmV1XPQ" data-version="2.0.229">Documented against Routes 2.0.229</p>
+    <p class="wiki-mod-version" data-modrinth="PfmV1XPQ" data-version="2.0.237">Documented against Routes 2.0.237</p>
   
                   
 
@@ -1373,7 +1373,27 @@ or wall. Random rolls one of twelve per route: every fence but mangrove and cher
 <tr>
 <td>Water crossing width</td>
 <td>10</td>
-<td>the marked lane across a lake or sea. Its own number, not a multiple of the road: open water reads much wider than it is</td>
+<td>the marked lane across a lake or sea. Its own number, not a multiple of the road: open water reads much wider than it is. Only used by the Pokémon markers</td>
+</tr>
+<tr>
+<td>Mark water routes</td>
+<td>on</td>
+<td>a route across open water is marked so you can follow it. Off, the water stays clean</td>
+</tr>
+<tr>
+<td>Water route markers</td>
+<td>Pokémon</td>
+<td>Pokémon: rocks sticking out of the water on both edges of the lane. Buoys: a line of red-and-white buoys beside the middle of the route. Lighthouses: small striped lighthouses, always lit. Every style marks the first and the last block of open water. Only water generated after the change is marked the new way; a world made before this setting keeps Pokémon (<code>route_water_style</code>, Routes 2.0.237)</td>
+</tr>
+<tr>
+<td>Buoy spacing</td>
+<td>12</td>
+<td>4–32, blocks of route between two buoys</td>
+</tr>
+<tr>
+<td>Lighthouse spacing</td>
+<td>32</td>
+<td>16–64, blocks of route between two lighthouses</td>
 </tr>
 <tr>
 <td>Steps at tunnel mouths</td>
