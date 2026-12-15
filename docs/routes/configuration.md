@@ -61,6 +61,7 @@ Balanced and Roads are the defaults. Change one of those options by hand and its
 | Road names | on | *Route 3: Steep Pass* on signposts, waypoints and zone banners; off keeps the plain *Route 3*. Roads already numbered keep their name |
 | Picnic stops | 3 | with [Cobblemon Picnic](../picnic/index.md) installed, the percent of rest stops that are a picnic table instead of a camp. 0 = never, 100 = every stop |
 | Route Pokémon | on | with Cobblemon 1.8 installed, wild Pokémon appear along the roads (see [Dynamic Routes](routes.md)). Off adds no new spots; the ones already there stay |
+| Route Pokémon from the biome | 100 | 0–100: how many route Pokémon spots pick from the Pokémon Cobblemon spawns in that biome. 100: all of them, so no Lapras in a desert; a land spot never gets a water Pokémon and a bridge gets flying Pokémon, from the biome when there are any. Lower it to mix in Pokémon from anywhere. Only new spots change (`route_pokemon_biome_percent`, Routes 2.0.251) |
 
 #### Road materials
 
