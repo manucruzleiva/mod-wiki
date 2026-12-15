@@ -80,7 +80,8 @@ flowchart TD
   now and then a stop is one of its picnic tables instead — about 3 in 100, set by **Picnic stops**
   in [Configuration](configuration.md).
 - **Landmarks along the way** — a road passing a pyramid, a tower or a ruin bends a little to go by
-  it, keeps off its footprint, and puts up a signpost with its name. No road is planned *to* a
+  it, keeps off its footprint, and puts up a signpost with its name. Every landmark within 48 blocks
+  of a road gets its own sign, also near a town. No road is planned *to* a
   landmark — see [Which structures get roads](which-structures.md).
 - **Villages, towns and cities** — a settlement's real size decides how many roads leave it, so the
   network has quiet hamlets and busy hubs. A fork out of a big town stands past its last houses, never
