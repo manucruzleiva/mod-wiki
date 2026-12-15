@@ -39,7 +39,8 @@ flowchart TD
 - **Water crossings** — always on the surface. A river gets a plank bridge with its pillars dropped to
   the riverbed, in one wood from end to end; a longer stretch stays an open lane of water to swim or
   sail, marked by rocks on both edges (or buoys or lighthouses, see [Configuration](configuration.md)),
-  most of them lit, and the road meets it at the
+  most of them lit; on a sharp turn the rocks follow the bend, stay out of the lane and at least 3 blocks
+  apart. The road meets it at the
   shore's own height. The seabed is never touched, and a frozen lake keeps its ice. Water the planner
   could not see coming (a river carved later by Streams Reflowing, an aquifer pool) is crossed on a
   timber bridge at the banks' height, not left as a swim gap. With Streams Reflowing installed, roads
