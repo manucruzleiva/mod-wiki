@@ -112,7 +112,8 @@ read only while **Routes' structure list** (under **Advanced**) is on.
   one at the coordinates `/locate` gave.
 - **A landmark**: follow a road that passes near it — within **How far a road detours**, 96 blocks
   unless you changed it. The road bends to go by
-  it, and a signpost beside the road names it.
+  it, and a signpost beside the road names it. Any landmark within 48 blocks of a road gets a sign,
+  even one the road does not bend for.
 - **Ignored**: no road goes to it, and none signs it.
 - **Underground town**: a road ends near the spot above it, beside a stairway going down.
 
@@ -124,11 +125,13 @@ read only while **Routes' structure list** (under **Advanced**) is on.
   middle of a ruin. Where a landmark fills the only way through, the road still gets built.
 - **It passes by it.** A landmark close to where a road is heading pulls the road over a few blocks so
   you walk past it. A road visits **at most one**, the one nearest its line, so roads don't zigzag.
-- **It signs it.** Where the road passes, a signpost beside it names the landmark. A structure from a
+- **It signs it.** Where the road passes within 48 blocks, a signpost beside it names the landmark and
+  points to it. Every landmark gets its own sign, also near a town; one between two roads is signed
+  once, on the nearer road. A structure from a
   mod the sign doesn't know is named from its id, so it still reads as a name.
 
 Each of the three has its own option under **Landmarks** on the ROUTES tab: **Roads go around
-landmarks**, **Roads pass by one landmark** and **Sign the landmark a road passes**.
+landmarks**, **Roads pass by one landmark** and **Sign the landmarks a road passes**.
 
 ---
 

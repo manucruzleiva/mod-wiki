@@ -32,7 +32,7 @@ name** (`/routes config set route_waystone_names false`).
   sits at the town's own depth, not on the ground above it.
   The route you reach is the one whose road you are standing on: where roads curve close to each other,
   it is the road that passes nearest, not the straight line between two towns (2.0.227).
-- **Landmark waypoints** — the landmark a road passes (the one its roadside sign names) gets a pin the
+- **Landmark waypoints** — each landmark a road passes (one its roadside sign names) gets a pin the
   first time you walk that stretch of road, in its own *Landmarks* set. Turn it off with **Landmark
   waypoints** in [Configuration](configuration.md#landmarks).
 - **Where the waypoints go** — one set for the whole mod, one per category, a set you name (use one
