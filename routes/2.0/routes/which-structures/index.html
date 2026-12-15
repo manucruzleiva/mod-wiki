@@ -1076,7 +1076,7 @@
               
               <article class="md-content__inner md-typeset">
                 
-    <p class="wiki-mod-version" data-modrinth="PfmV1XPQ" data-version="2.0.247">Documented against Routes 2.0.247</p>
+    <p class="wiki-mod-version" data-modrinth="PfmV1XPQ" data-version="2.0.248">Documented against Routes 2.0.248</p>
   
                   
 
@@ -1218,7 +1218,8 @@ read only while <strong>Routes' structure list</strong> (under <strong>Advanced<
   one at the coordinates <code>/locate</code> gave.</li>
 <li><strong>A landmark</strong>: follow a road that passes near it — within <strong>How far a road detours</strong>, 96 blocks
   unless you changed it. The road bends to go by
-  it, and a signpost beside the road names it.</li>
+  it, and a signpost beside the road names it. Any landmark within 48 blocks of a road gets a sign,
+  even one the road does not bend for.</li>
 <li><strong>Ignored</strong>: no road goes to it, and none signs it.</li>
 <li><strong>Underground town</strong>: a road ends near the spot above it, beside a stairway going down.</li>
 </ul>
@@ -1229,11 +1230,13 @@ read only while <strong>Routes' structure list</strong> (under <strong>Advanced<
   middle of a ruin. Where a landmark fills the only way through, the road still gets built.</li>
 <li><strong>It passes by it.</strong> A landmark close to where a road is heading pulls the road over a few blocks so
   you walk past it. A road visits <strong>at most one</strong>, the one nearest its line, so roads don't zigzag.</li>
-<li><strong>It signs it.</strong> Where the road passes, a signpost beside it names the landmark. A structure from a
+<li><strong>It signs it.</strong> Where the road passes within 48 blocks, a signpost beside it names the landmark and
+  points to it. Every landmark gets its own sign, also near a town; one between two roads is signed
+  once, on the nearer road. A structure from a
   mod the sign doesn't know is named from its id, so it still reads as a name.</li>
 </ul>
 <p>Each of the three has its own option under <strong>Landmarks</strong> on the ROUTES tab: <strong>Roads go around
-landmarks</strong>, <strong>Roads pass by one landmark</strong> and <strong>Sign the landmark a road passes</strong>.</p>
+landmarks</strong>, <strong>Roads pass by one landmark</strong> and <strong>Sign the landmarks a road passes</strong>.</p>
 <hr />
 <h2 id="the-list-routes-ships">The list Routes ships<a class="headerlink" href="#the-list-routes-ships" title="Permanent link">&para;</a></h2>
 <p>Routes comes with its own answer for the structures of the packs it is tested on — which are towns,
