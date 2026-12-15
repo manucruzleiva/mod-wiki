@@ -1032,7 +1032,7 @@
               
               <article class="md-content__inner md-typeset">
                 
-    <p class="wiki-mod-version" data-modrinth="PfmV1XPQ" data-version="2.0.252">Documented against Routes 2.0.252</p>
+    <p class="wiki-mod-version" data-modrinth="PfmV1XPQ" data-version="2.0.253">Documented against Routes 2.0.253</p>
   
                   
 
@@ -1474,6 +1474,11 @@ or wall. Random rolls one of twelve per route: every fence but mangrove and cher
 <td>Roads end on their fork</td>
 <td>on</td>
 <td>every road of a fork ends on the fork itself, so the roads that part there meet at one point, also where the fork stands over water. Off, each road ends where its own planning grid puts it, up to seven blocks beside the fork, as it did up to Routes 2.0.187: on land the levelled ground of the fork hides that, but over water a bridge could stop beside the others with open water between. <strong>Fixed per world</strong> (<code>route_fork_ends</code>)</td>
+</tr>
+<tr>
+<td>Water routes leave bridges by a ramp</td>
+<td>on</td>
+<td>where a fork stands on a bridge and one of its roads goes on by water, that water route starts with a plank deck at the bridge's height that steps down half a slab per block until it is flush with the water, railed on both sides; the water markers start where the deck ends. Off, the bridge ends in an open edge above the water, as before 2.0.253. <code>/routes config set route_fork_landings &lt;true\|false&gt;</code>. Only chunks generated after the change get the ramp</td>
 </tr>
 <tr>
 <td>Roads join in front of the street end</td>
