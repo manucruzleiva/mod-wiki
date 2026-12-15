@@ -1032,7 +1032,7 @@
               
               <article class="md-content__inner md-typeset">
                 
-    <p class="wiki-mod-version" data-modrinth="PfmV1XPQ" data-version="2.0.254">Documented against Routes 2.0.254</p>
+    <p class="wiki-mod-version" data-modrinth="PfmV1XPQ" data-version="2.0.255">Documented against Routes 2.0.255</p>
   
                   
 
@@ -1479,6 +1479,16 @@ or wall. Random rolls one of twelve per route: every fence but mangrove and cher
 <td>Water routes leave bridges by a ramp</td>
 <td>on</td>
 <td>where a fork stands on a bridge and one of its roads goes on by water, that water route starts with a plank deck at the bridge's height that steps down half a slab per block until it is flush with the water, railed on both sides; the water markers start where the deck ends. Off, the bridge ends in an open edge above the water, as before 2.0.253. <code>/routes config set route_fork_landings &lt;true\|false&gt;</code>. Only chunks generated after the change get the ramp</td>
+</tr>
+<tr>
+<td>Open water crossings</td>
+<td>on</td>
+<td>where water routes meet in open water there is no platform: the lanes stay flush with the water up to the crossing and no rocks, buoys or lighthouses stand within 6 blocks of it; a road that reaches the crossing on a bridge steps down to the water. Off, a plank deck or a stone pad stands at the crossing, as before 2.0.255. <code>/routes config set route_water_fork_open &lt;true\|false&gt;</code>. Only chunks generated after the change</td>
+</tr>
+<tr>
+<td>Lighthouse at water crossings</td>
+<td>on</td>
+<td>a small striped lighthouse (stone base, white-red-white tower, glowstone light) marks a crossing of water routes, with one direction sign per route on its sides. Off, the crossing is only open water. <code>/routes config set route_water_fork_beacon &lt;true\|false&gt;</code>. Only chunks generated after the change</td>
 </tr>
 <tr>
 <td>Roads join in front of the street end</td>
