@@ -37,9 +37,10 @@ section says what to send.
 
 With **Structurify** (Routes 2.0.257 or newer), a town that Structurify keeps from generating, for
 example with its flatness check or its biome check, gets no road: Routes asks the game whether the
-town really generates before it draws roads to it. Towns you turn off in Structurify, its
-distance-from-world-center limit and placement attempts above 1 are not taken into account yet, so a
-road can still end where such a town would have stood.
+town really generates before it draws roads to it. A single structure turned off in Structurify
+(whole structure sets turned off already work), its distance-from-world-center limit and placement
+attempts above 1 are not taken into account yet, so a road can still end where such a town would
+have stood.
 
 ## `/routes status` says nothing discovered, or my map shows no roads
 
