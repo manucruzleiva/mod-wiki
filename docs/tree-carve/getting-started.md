@@ -100,6 +100,9 @@ Stripping converts the **whole block**, not the face you were pointing at, so ev
 log is gone, not only the one in front of you. An axe on a log with nothing carved on it behaves as
 it always has.
 
+On a server with `axeStrips` turned off, the axe still strips the log but the message stays on the
+stripped wood, on Fabric and NeoForge alike.
+
 The message goes only when the log really is stripped. If the axe does not strip it (adventure mode,
 a shield in the off-hand without sneaking, another mod cancelling the click), the bark and the message
 both stay.
