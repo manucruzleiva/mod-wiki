@@ -176,7 +176,8 @@ Each trader decides what happens to the Pokémon you give it:
   Its ask is borrowed from the trader pools of its own category and tier.
 - **Joins the trainer's team**, for an RCT trainer: it is added to that trainer's battle team, six at
   most. The trainer's own members always stay, the oldest traded one leaves to make room, and every
-  player meets the same team.
+  player meets the same team. The team is kept after a server restart, whatever order the mods load
+  in.
 
 ## The marker
 
