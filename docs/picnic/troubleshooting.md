@@ -66,6 +66,18 @@ table with the matching basket in its slot the first time it loads, and works ex
 Basic and Advanced tables keep the basket they were crafted with (the slot shows a padlock). Water,
 Fire, Strange, Alpha and Combat baskets go in an **Expert** table.
 
+## The game stays on "Saving world" when I quit
+
+On Minecraft 1.21.1 a quit soon after you reach new terrain (a teleport, fast flight, a lagging
+server) can stay on "Saving world" for good. The loop is in Minecraft's own chunk code: a chunk that is
+still generating keeps putting its unload back in the queue, and the save never finishes. It was seen
+with mods (in Picnic's test runs, on Fabric and NeoForge); Picnic adds no chunk loads on that path, and
+a vanilla-only repro is still pending. A dedicated server's `/stop` can hang the same way.
+
+What to do: wait a few seconds after arriving somewhere new before you quit. If it already hangs,
+close the game; chunks not saved since the last autosave are lost. Tracked as
+[cobblemon-picnic#177](https://github.com/manucruzleiva/cobblemon-picnic/issues/177).
+
 ## Reporting a bug
 
 Every re-roll is written to `logs/latest.log` (unless `/picnic config reroll log false`): what was
