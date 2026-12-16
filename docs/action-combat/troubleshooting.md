@@ -18,6 +18,12 @@ version as the server.
 Action Combat needs Kotlin for Forge **5.10 or newer** on NeoForge (as Cobblemon 1.8.1 does). Update
 it; an older one used to crash the server on rejoin instead.
 
+## NeoForge stops while loading with Radical Cobblemon Trainers
+
+Update Action Combat to **0.1.97 or newer**. Older builds looked up RCT's classes too early on NeoForge, so
+RCT could not register its trainers and the game stopped at start. Action Combat now reads RCT, Mega
+Showdown and PokeBelt without running their setup.
+
 ## Q does nothing
 
 It needs **Cobblemon: Mega Showdown**, the right held item and key item ([Battle
