@@ -20,7 +20,7 @@ it; an older one used to crash the server on rejoin instead.
 
 ## NeoForge stops while loading with Radical Cobblemon Trainers
 
-Update Action Combat to **0.1.96 or newer**. Older builds looked up RCT's classes too early on NeoForge, so
+Update Action Combat to **0.1.97 or newer**. Older builds looked up RCT's classes too early on NeoForge, so
 RCT could not register its trainers and the game stopped at start. Action Combat now reads RCT, Mega
 Showdown and PokeBelt without running their setup.
 
