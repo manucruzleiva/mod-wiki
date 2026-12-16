@@ -19,6 +19,12 @@ If it says **it has nothing to trade right now**, you have taken every offer it 
 You have not beaten that trainer yet, by RCT's own record. Beat it once and its right-click trades
 from then on.
 
+## An RCT trainer does not keep what I gave it, or never says it will trade
+
+Update to PokeTrades **0.0.37** or newer. Before it, if PokeTrades loaded before Radical Cobblemon
+Trainers, a trader with `"destination": "team"` did not add what it received to the trainer's team,
+and the "will trade with you now" chat line never arrived after a win.
+
 ## A trader has no money offers
 
 Money offers need a currency: install **CobbleDollars**. Without it they are left off every trader,
