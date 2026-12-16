@@ -22,6 +22,10 @@ their own.
 
 <p class="flow__note">If any check fails, nothing happens.</p>
 
+When you **punch a block**, the HM acts on the block you punched, even if you turned the camera
+right after the click. That holds for Rock Smash, Dig, Cut, Strength, Charge, Teleport, Rototiller
+and Tail Whip. A click at open sky and the Activate HM key aim along your view, as before.
+
 !!! note "Not during a battle"
     **Teleport, Growth, Minimize, Decorate and Camouflage** refuse while you are in a battle and say
     so: "✖ &lt;HM&gt; — you can't use it during a battle." That covers Cobblemon battles (wild or
