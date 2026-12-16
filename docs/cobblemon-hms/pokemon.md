@@ -30,8 +30,8 @@ minutes of one aura.
 hear it eat. Oran, Sitrus, Lum and the other berries Cobblemon already uses still heal or cure as
 before when they would, and feed it too. Sneak + right-click still opens the interaction wheel.
 
-Not in a fight: while the Pokémon is in a Cobblemon battle or a Cobblemon Action Combat fight, a
-right-click with a berry does nothing to it and the action bar reads "&lt;name&gt; is in a battle." Feed
+Not in a fight: while you are in a Cobblemon battle or a Cobblemon Action Combat fight, a
+right-click on your Pokémon with a berry does nothing and the action bar reads "&lt;name&gt; is in a battle." Feed
 it once the fight is over.
 
 **At 0 fullness it keeps working**, so nothing switches off in the middle of a cave. But each point
