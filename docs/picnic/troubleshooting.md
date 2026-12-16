@@ -68,15 +68,17 @@ Fire, Strange, Alpha and Combat baskets go in an **Expert** table.
 
 ## The game stays on "Saving world" when I quit
 
-On Minecraft 1.21.1 a quit soon after you reach new terrain (a teleport, fast flight, a lagging
-server) can stay on "Saving world" for good. The loop is in Minecraft's own chunk code: a chunk that is
-still generating keeps putting its unload back in the queue, and the save never finishes. It was seen
-with mods (in Picnic's test runs, on Fabric and NeoForge); Picnic adds no chunk loads on that path, and
-a vanilla-only repro is still pending. A dedicated server's `/stop` can hang the same way.
+On Minecraft 1.21.1 a quit soon after you reach new terrain can stay on "Saving world" until you close
+the game. It shows up when the server is lagging and chunks you just left load again (you turn back,
+teleport a second time, or a command or mod loads them) while new terrain nearby is still generating.
+The loop is in Minecraft's own chunk code: a chunk that is still generating keeps putting its unload
+back in the queue, and the save never finishes. It was seen with mods, in Picnic's test runs on Fabric
+and NeoForge; Picnic loads no chunks on that path, and a vanilla-only repro is still pending. A
+dedicated server's `/stop` takes the same code path, but no hang has been seen there yet.
 
-What to do: wait a few seconds after arriving somewhere new before you quit. If it already hangs,
-close the game; chunks not saved since the last autosave are lost. Tracked as
-[cobblemon-picnic#177](https://github.com/manucruzleiva/cobblemon-picnic/issues/177).
+What to do: waiting a few seconds after arriving somewhere new before you quit may help. If it already
+hangs, close the game; chunks not saved since the last autosave are lost. Tracked as
+[Picnic issue #177](https://github.com/manucruzleiva/cobblemon-picnic/issues/177).
 
 ## Reporting a bug
 
