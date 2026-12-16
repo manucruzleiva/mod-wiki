@@ -761,6 +761,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#the-game-stays-on-saving-world-when-i-quit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The game stays on "Saving world" when I quit
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#reporting-a-bug" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -952,6 +963,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#the-game-stays-on-saving-world-when-i-quit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The game stays on "Saving world" when I quit
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#reporting-a-bug" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1040,6 +1062,17 @@ table with the matching basket in its slot the first time it loads, and works ex
 <h2 id="i-cant-put-a-special-basket-in-my-table">I can't put a special basket in my table<a class="headerlink" href="#i-cant-put-a-special-basket-in-my-table" title="Permanent link">&para;</a></h2>
 <p>Basic and Advanced tables keep the basket they were crafted with (the slot shows a padlock). Water,
 Fire, Strange, Alpha and Combat baskets go in an <strong>Expert</strong> table.</p>
+<h2 id="the-game-stays-on-saving-world-when-i-quit">The game stays on "Saving world" when I quit<a class="headerlink" href="#the-game-stays-on-saving-world-when-i-quit" title="Permanent link">&para;</a></h2>
+<p>On Minecraft 1.21.1 a quit soon after you reach new terrain can stay on "Saving world" until you close
+the game. It shows up when the server is lagging and chunks you just left load again (you turn back,
+teleport a second time, or a command or mod loads them) while new terrain nearby is still generating.
+The loop is in Minecraft's own chunk code: a chunk that is still generating keeps putting its unload
+back in the queue, and the save never finishes. It was seen with mods, in Picnic's test runs on Fabric
+and NeoForge; Picnic loads no chunks on that path, and a vanilla-only repro is still pending. A
+dedicated server's <code>/stop</code> takes the same code path, but no hang has been seen there yet.</p>
+<p>What to do: waiting a few seconds after arriving somewhere new before you quit may help. If it already
+hangs, close the game; chunks not saved since the last autosave are lost. Tracked as
+<a href="https://github.com/manucruzleiva/cobblemon-picnic/issues/177">Picnic issue #177</a>.</p>
 <h2 id="reporting-a-bug">Reporting a bug<a class="headerlink" href="#reporting-a-bug" title="Permanent link">&para;</a></h2>
 <p>Every re-roll is written to <code>logs/latest.log</code> (unless <code>/picnic config reroll log false</code>): what was
 cleared and what spawned, with species, level and position. Attach that part of the log to a report
