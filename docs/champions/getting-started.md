@@ -21,7 +21,7 @@ Drop **one** jar, the one for your loader, never both.
     | | |
     |---|---|
     | Minecraft | 1.21.1 |
-    | Required | [Cobblemon](https://modrinth.com/mod/cobblemon) 1.8 and what it needs ([Kotlin for Forge](https://modrinth.com/mod/kotlin-for-forge), Architectury API) |
+    | Required | [Cobblemon](https://modrinth.com/mod/cobblemon) 1.8 and what it needs ([Kotlin for Forge](https://modrinth.com/mod/kotlin-for-forge) 5 or newer, Architectury API) |
     | Recommended | [Cobblemon: PlayerXP](https://modrinth.com/mod/cobblemon-playerxp) |
     | Optional | [CobbleDollars](https://modrinth.com/mod/cobbledollars) · [Impactor](https://modrinth.com/mod/impactor) · [Cloth Config](https://modrinth.com/mod/cloth-config) for the settings screen |
 
