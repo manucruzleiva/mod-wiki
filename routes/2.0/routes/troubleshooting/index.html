@@ -876,7 +876,7 @@
               
               <article class="md-content__inner md-typeset">
                 
-    <p class="wiki-mod-version" data-modrinth="PfmV1XPQ" data-version="2.0.256">Documented against Routes 2.0.256</p>
+    <p class="wiki-mod-version" data-modrinth="PfmV1XPQ" data-version="2.0.257">Documented against Routes 2.0.257</p>
   
                   
 
@@ -908,6 +908,12 @@ worlds</strong> setting, <code>route_legacy_hint</code>, on by default, turns th
 <p>Routes only connects the structures it finds in your world, and it decides that per kind of
 structure. See <a href="../which-structures/">Which Structures Get Roads</a>. If one still looks wrong, the next
 section says what to send.</p>
+<p>With <strong>Structurify</strong> (Routes 2.0.257 or newer), a town that Structurify keeps from generating, for
+example with its flatness check or its biome check, gets no road: Routes asks the game whether the
+town really generates before it draws roads to it. A single structure turned off in Structurify
+(whole structure sets turned off already work), its distance-from-world-center limit and placement
+attempts above 1 are not taken into account yet, so a road can still end where such a town would
+have stood.</p>
 <h2 id="routes-status-says-nothing-discovered-or-my-map-shows-no-roads"><code>/routes status</code> says nothing discovered, or my map shows no roads<a class="headerlink" href="#routes-status-says-nothing-discovered-or-my-map-shows-no-roads" title="Permanent link">&para;</a></h2>
 <p>Nothing in Routes "starts" or runs in the background: roads are built as chunks generate, and a
 route is counted the moment its first chunk is drawn. The only progress you see is the spawn
