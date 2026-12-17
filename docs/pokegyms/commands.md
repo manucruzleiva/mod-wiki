@@ -36,6 +36,7 @@ and is written to the config file so it survives one.
 | `/pokegyms config evolution enabled <true\|false>` | Switches the [evolution stage](gyms.md#level-scaling) of scaled teams on or off; needs `scaling` on, `evolution` has no numbers, and takes `reset` too. |
 | `/pokegyms config medals enabled <true\|false>` | Switches the [medal](gyms.md#medals) for beating a player leader on or off; `medals` has no numbers, and takes `reset` too. |
 | `/pokegyms config badges enabled <true\|false>` | Switches the [mainline badge](gyms.md#mainline-badges) for beating a City leader on or off; `badges` has no numbers, and takes `reset` too. |
+| `/pokegyms config hm_rewards <setting> <value>` | Sets `enabled` or `rematch_chance` of the [HM rewards](gyms.md#hm-rewards); takes `reset` too. |
 | `/pokegyms config disciples enabled <true\|false>` | Switches [disciples](gyms.md#disciples) on or off; `disciples` has no numbers, and takes `reset` too. |
 | `/pokegyms config city_disciples enabled <true\|false>` | Switches the [City disciples](gyms.md#city-disciples) on or off; `city_disciples` has no numbers, and takes `reset` too. |
 | `/pokegyms config takeover <setting> <value>` | Sets `fee` of a [gym takeover](gyms.md#taking-over-a-gym); `takeover` takes `enabled` and `reset` too. |
@@ -85,6 +86,10 @@ The settings live in `config/cobblemon_pokegyms.json` on the server:
   },
   "badges": {
     "enabled": true
+  },
+  "hm_rewards": {
+    "enabled": true,
+    "rematch_chance": 0
   },
   "winner_share": {
     "enabled": true,
@@ -148,6 +153,8 @@ The settings live in `config/cobblemon_pokegyms.json` on the server:
 | `evolution.enabled` | `true` | | Off: a scaled team keeps its registered species instead of taking the evolution stage of its new level. Needs `scaling` on. |
 | `medals.enabled` | `true` | | Off: beating a player leader gives no medal. Medals already given stay. |
 | `badges.enabled` | `true` | | Off: beating a City leader gives no badge. Badges already given stay. |
+| `hm_rewards.enabled` | `true` | | Off: beating a City leader gives no [HM TM](gyms.md#hm-rewards). TMs already given stay. |
+| `hm_rewards.rematch_chance` | `0` | 0 to 100 | Chance, in %, that a rematch won against a City leader gives its TM again. `0`: only the first win gives it. |
 | `winner_share.enabled` | `true` | | Off: beating a player leader takes nothing from the vault. |
 | `winner_share.percent` | `10` | 0 to 100 | The share of the gym's vault the winner takes, rounded down. `0` takes nothing. |
 | `disciples.enabled` | `true` | | Off: a holder cannot invite, and an invited player cannot accept or register. Disciples already there stay, and the holder can still remove them. |

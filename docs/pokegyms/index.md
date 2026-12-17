@@ -60,6 +60,8 @@ inside its door: the one place where everything about that gym happens.
   the leader and the date, or a signed Badge It badge when the leader registered one.
 - 🎖️ **[Mainline badges](gyms.md#mainline-badges)**: with PKGBadges installed, beating a City leader gives the
   badge that leader gives in the main games.
+- 💿 **[HM rewards](gyms.md#hm-rewards)**: the first win against a City leader gives the TM of that leader's HM,
+  Cut from Misty, Flash from Brock.
 - 📈 **[Level scaling](gyms.md#level-scaling)**: a leader's team, and every RCT trainer's, fights at the level of your best
   Pokémon, up or down, evolution stage included, so a battle is fair at any stage.
 - ⚔️ **[Gym battles, recognised](gyms.md#gym-battles)**: a battle against a trainer inside a gym

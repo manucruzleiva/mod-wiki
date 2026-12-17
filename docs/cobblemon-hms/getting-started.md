@@ -25,6 +25,9 @@ later swapped out. It has to be yours, sent out, and within 24 blocks. A server 
 so that the move in its learnset, or its species, is enough; see
 [Configuration](configuration.md#activation).
 
+With [PokeGyms](../pokegyms/gyms.md#hm-rewards), the first win against a City leader also gives you the TM of that
+leader's HM: teach it to a Pokémon and it can lend it to you.
+
 **Riding your own Pokémon, sneak + right-click** opens its Field moves without getting off, so you
 can switch Surf, Agility and the rest mid-ride.
 
