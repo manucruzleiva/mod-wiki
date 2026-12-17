@@ -832,7 +832,7 @@
               
               <article class="md-content__inner md-typeset">
                 
-    <p class="wiki-mod-version">Documented against Cobblemon PokeGyms 0.0.56</p>
+    <p class="wiki-mod-version">Documented against Cobblemon PokeGyms 0.0.58</p>
   
                   
 
@@ -913,6 +913,10 @@ and is written to the config file so it survives one.</p>
 <td>Switches the <a href="../gyms/#mainline-badges">mainline badge</a> for beating a City leader on or off; <code>badges</code> has no numbers, and takes <code>reset</code> too.</td>
 </tr>
 <tr>
+<td><code>/pokegyms config hm_rewards &lt;setting&gt; &lt;value&gt;</code></td>
+<td>Sets <code>enabled</code> or <code>rematch_chance</code> of the <a href="../gyms/#hm-rewards">HM rewards</a>; takes <code>reset</code> too.</td>
+</tr>
+<tr>
 <td><code>/pokegyms config disciples enabled &lt;true\|false&gt;</code></td>
 <td>Switches <a href="../gyms/#disciples">disciples</a> on or off; <code>disciples</code> has no numbers, and takes <code>reset</code> too.</td>
 </tr>
@@ -989,6 +993,10 @@ and is written to the config file so it survives one.</p>
 <span class="w">  </span><span class="p">},</span>
 <span class="w">  </span><span class="nt">"badges"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="nt">"enabled"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span>
+<span class="w">  </span><span class="p">},</span>
+<span class="w">  </span><span class="nt">"hm_rewards"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"enabled"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"rematch_chance"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span>
 <span class="w">  </span><span class="p">},</span>
 <span class="w">  </span><span class="nt">"winner_share"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="nt">"enabled"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
@@ -1133,6 +1141,18 @@ and is written to the config file so it survives one.</p>
 <td><code>true</code></td>
 <td></td>
 <td>Off: beating a City leader gives no badge. Badges already given stay.</td>
+</tr>
+<tr>
+<td><code>hm_rewards.enabled</code></td>
+<td><code>true</code></td>
+<td></td>
+<td>Off: beating a City leader gives no <a href="../gyms/#hm-rewards">HM TM</a>. TMs already given stay.</td>
+</tr>
+<tr>
+<td><code>hm_rewards.rematch_chance</code></td>
+<td><code>0</code></td>
+<td>0 to 100</td>
+<td>Chance, in %, that a rematch won against a City leader gives its TM again. <code>0</code>: only the first win gives it.</td>
 </tr>
 <tr>
 <td><code>winner_share.enabled</code></td>

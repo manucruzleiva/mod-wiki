@@ -682,6 +682,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#hm-rewards" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HM rewards
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#level-scaling" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1169,6 +1180,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#hm-rewards" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HM rewards
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#level-scaling" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1298,7 +1320,7 @@
               
               <article class="md-content__inner md-typeset">
                 
-    <p class="wiki-mod-version">Documented against Cobblemon PokeGyms 0.0.56</p>
+    <p class="wiki-mod-version">Documented against Cobblemon PokeGyms 0.0.58</p>
   
                   
 
@@ -1575,6 +1597,155 @@ optional.</p>
   nothing (the server logs it once). Without PKGBadges no badge is given, and the start-up log says so.</li>
 <li><strong>Operators can switch it off</strong> with <a href="../commands/#configuration"><code>/pokegyms config badges enabled false</code></a>:
   no win gives a badge, and badges already given stay.</li>
+</ul>
+<h2 id="hm-rewards">HM rewards<a class="headerlink" href="#hm-rewards" title="Permanent link">&para;</a></h2>
+<p>The first time you beat a <strong>City leader</strong>, they hand you the <strong>TM of their HM</strong>: Misty gives Cut, Brock gives
+Flash, and so on. It is Cobblemon's own TM. With <a href="https://manucruzleiva.github.io/mod-wiki/cobblemon-hms/latest/cobblemon-hms/">Cobblemon HMs</a>, teach it to a Pokémon
+and that Pokémon lends you the HM.</p>
+<ul>
+<li><strong>Once per gym.</strong> Each gym gives you its TM once, also after its licence ends and the leader returns. A rematch
+  gives none, unless the server raises <code>hm_rewards.rematch_chance</code>. A rematch means beating the gym's disciples
+  again, with the penalty in hand.</li>
+<li><strong>Only a win against the City leader.</strong> Losing, running away, a battle the server stops, a disciple, a player
+  leader or the Champion give no TM. A win in a real-time fight of Cobblemon Action Combat counts.</li>
+<li>
+<p><strong>Which HM.</strong> The 16 Kanto and Johto leaders give the HM their badge allows in the main games, when Cobblemon HMs
+  has it, or else one of their type:</p>
+<table>
+<thead>
+<tr>
+<th>Leader</th>
+<th>HM</th>
+<th>Leader</th>
+<th>HM</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Brock</td>
+<td>Flash</td>
+<td>Falkner</td>
+<td>Flash</td>
+</tr>
+<tr>
+<td>Misty</td>
+<td>Cut</td>
+<td>Bugsy</td>
+<td>Cut</td>
+</tr>
+<tr>
+<td>Lt. Surge</td>
+<td>Charge</td>
+<td>Whitney</td>
+<td>Strength</td>
+</tr>
+<tr>
+<td>Erika</td>
+<td>Strength</td>
+<td>Morty</td>
+<td>Surf</td>
+</tr>
+<tr>
+<td>Koga</td>
+<td>Surf</td>
+<td>Chuck</td>
+<td>Rock Smash</td>
+</tr>
+<tr>
+<td>Sabrina</td>
+<td>Calm Mind</td>
+<td>Jasmine</td>
+<td>Magnet Rise</td>
+</tr>
+<tr>
+<td>Blaine</td>
+<td>Sunny Day</td>
+<td>Pryce</td>
+<td>Snowscape</td>
+</tr>
+<tr>
+<td>Giovanni</td>
+<td>Dig</td>
+<td>Clair</td>
+<td>Outrage</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>
+<p><strong>Every other leader gives the HM of its team's main type</strong>, the type that also picks its
+  <a href="#city-disciples">disciples</a>:</p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>HM</th>
+<th>Type</th>
+<th>HM</th>
+<th>Type</th>
+<th>HM</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Normal</td>
+<td>Strength</td>
+<td>Fighting</td>
+<td>Rock Smash</td>
+<td>Rock</td>
+<td>Rock Climb</td>
+</tr>
+<tr>
+<td>Fire</td>
+<td>Sunny Day</td>
+<td>Poison</td>
+<td>Surf</td>
+<td>Ghost</td>
+<td>Flash</td>
+</tr>
+<tr>
+<td>Water</td>
+<td>Dive</td>
+<td>Ground</td>
+<td>Dig</td>
+<td>Dragon</td>
+<td>Outrage</td>
+</tr>
+<tr>
+<td>Grass</td>
+<td>Cut</td>
+<td>Flying</td>
+<td>Tailwind</td>
+<td>Dark</td>
+<td>Rock Climb</td>
+</tr>
+<tr>
+<td>Electric</td>
+<td>Charge</td>
+<td>Psychic</td>
+<td>Calm Mind</td>
+<td>Steel</td>
+<td>Magnet Rise</td>
+</tr>
+<tr>
+<td>Ice</td>
+<td>Snowscape</td>
+<td>Bug</td>
+<td>Cut</td>
+<td>Fairy</td>
+<td>Calm Mind</td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>
+<p><strong>A full inventory is no loss.</strong> The TM drops at your feet.</p>
+</li>
+<li><strong>Datapacks can change the map.</strong> <code>data/cobblemon_pokegyms/hm_rewards.json</code> has a <code>leaders</code> part (a trainer id,
+  or a leader's name for all its variants) and a <code>types</code> part, each naming a move. When Cobblemon has no TM for
+  the leader's move, its type's move is used; with neither, the leader gives nothing and the server logs it once.</li>
+<li><strong>Operators can switch it off</strong> with <a href="../commands/#configuration"><code>/pokegyms config hm_rewards enabled false</code></a>:
+  no win gives a TM, and TMs already given stay.</li>
 </ul>
 <h2 id="level-scaling">Level scaling<a class="headerlink" href="#level-scaling" title="Permanent link">&para;</a></h2>
 <p>A gym leader's team fights at <strong>your level</strong>, whatever levels it was registered at. So does the team of
