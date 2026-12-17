@@ -194,6 +194,7 @@ below for settings that shape the network.
 | Option | Default | Notes |
 | --- | --- | --- |
 | Start in a town | on | move a new world's spawn into the nearest town; off leaves the vanilla wilderness spawn. Only a world being created does this: a world you already had keeps its spawn when Routes arrives (`/routes debug spawn` moves it by hand) |
+| Start in this town first | Pallet Town (`ccs:pallet`) | towns a new world starts in when one of them stands within the spawn search, ahead of nearer towns. With Cobblemon Cities & Structures you start in Pallet Town. **Never start in** still wins; empty the list to start in the nearest town. Structure ids or `#tags` (`spawn_prefer`, Routes 2.0.258) |
 | Prepare the land around spawn | 512 | chunks built in the background the first time you enter, so the roads and towns around spawn are already built when you walk out. The default reaches the spawn town and its first road, about 200 blocks. 0 = off |
 
 ### Advanced
