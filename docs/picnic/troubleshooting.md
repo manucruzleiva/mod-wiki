@@ -27,6 +27,13 @@ Over an ocean or a river the message names the biome, because the biome decides 
 come at all. With the first two messages the bread is spent: the area was cleared, and that can't be
 undone.
 
+## A re-roll spawned fewer Pokémon than usual on snowy or leafy grass
+
+On Cobblemon 1.8.0, Picnic 6.0.2 and older could come up one or two Pokémon short when the grass
+around the table was partly covered by snow layers or fallen leaves and the re-roll radius was small.
+Picnic 6.0.3 spawns on those spots itself, so they count like bare grass. Update Picnic. On Cobblemon
+1.8.4 and later Picnic almost never needs to do this.
+
 ## The table said it spawned Pokémon, but I can't see them
 
 Fliers take off. For 30 seconds after a re-roll a flier that leaves the table's radius turns back, so
