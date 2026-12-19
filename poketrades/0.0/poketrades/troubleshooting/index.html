@@ -912,7 +912,7 @@
               
               <article class="md-content__inner md-typeset">
                 
-    <p class="wiki-mod-version">Documented against Cobblemon PokeTrades 0.0.39</p>
+    <p class="wiki-mod-version">Documented against Cobblemon PokeTrades 0.0.42</p>
   
                   
 
@@ -924,6 +924,9 @@ for you.</p>
 <h2 id="i-cant-join-the-server">I can't join the server<a class="headerlink" href="#i-cant-join-the-server" title="Permanent link">&para;</a></h2>
 <p>The server runs PokeTrades and your game does not. Install it on your game too: a trader's NPC data
 is sent to every client, and a client without the mod cannot read it.</p>
+<p>If the server also runs Radical Cobblemon Trainers and you are kicked with <strong>Invalid player data</strong>,
+update PokeTrades to <strong>0.0.41</strong> or newer. Before it, PokeTrades read the trainer RCT makes for each
+joining player as an NPC trainer, RCT hit an error, and the join failed.</p>
 <h2 id="right-clicking-a-trader-does-nothing">Right-clicking a trader does nothing<a class="headerlink" href="#right-clicking-a-trader-does-nothing" title="Permanent link">&para;</a></h2>
 <p>Its interaction names a trader no datapack loads: the server log says which, once. If the line above
 the hotbar says the trader <strong>is not trading on this server</strong>, an operator switched <code>npc_traders</code> off.
@@ -932,9 +935,12 @@ If it says <strong>it has nothing to trade right now</strong>, you have taken ev
 <p>You have not beaten that trainer yet, by RCT's own record. Beat it once and its right-click trades
 from then on.</p>
 <h2 id="an-rct-trainer-does-not-keep-what-i-gave-it-or-never-says-it-will-trade">An RCT trainer does not keep what I gave it, or never says it will trade<a class="headerlink" href="#an-rct-trainer-does-not-keep-what-i-gave-it-or-never-says-it-will-trade" title="Permanent link">&para;</a></h2>
-<p>Update to PokeTrades <strong>0.0.37</strong> or newer. Before it, if PokeTrades loaded before Radical Cobblemon
+<p>Update to PokeTrades <strong>0.0.42</strong> or newer. Before 0.0.37, if PokeTrades loaded before Radical Cobblemon
 Trainers, a trader with <code>"destination": "team"</code> did not add what it received to the trainer's team,
-and the "will trade with you now" chat line never arrived after a win.</p>
+and the "will trade with you now" chat line never arrived after a win. Before 0.0.42 the same could
+happen on Fabric whatever the load order. Since 0.0.42 the server log says <strong>Bound to rctmod's RCT
+API</strong> at startup. If a warning just before it lists the RCT instances it found, or the log says
+<strong>Could not read rctmod's own RCT API</strong> instead, post that line in the Discord.</p>
 <h2 id="a-trader-has-no-money-offers">A trader has no money offers<a class="headerlink" href="#a-trader-has-no-money-offers" title="Permanent link">&para;</a></h2>
 <p>Money offers need a currency: install <strong>CobbleDollars</strong>. Without it they are left off every trader,
 and the server log says so once.</p>
