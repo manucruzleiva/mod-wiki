@@ -24,11 +24,11 @@ libraries. See [Getting Started](getting-started.md#requirements).
 Fixed in 0.0.11: a caught Pokémon's body is let go as soon as the ball catches it. On an older build,
 update the mod.
 
-## Do I need to update from 0.0.16 to 0.0.29?
+## What changed in the development build since 0.0.16?
 
-Only to stay on the latest. 0.0.17 to 0.0.29 change the mod's own test setup and nothing else: the window,
-the flee, the Nuzlocke gate, commands and the config file work exactly as in 0.0.16, and no setting moved.
-If you update, update the server and every player's game together.
+Nothing you can see in game. 0.0.17 to 0.0.29 change the mod's own test setup only: the window, the flee,
+the Nuzlocke gate, commands and the config file work exactly as in 0.0.16, and no setting moved. If you
+run a development build, put the same build on the server and on every player's game.
 
 ## The window is shorter or longer than 60 seconds
 
