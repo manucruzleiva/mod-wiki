@@ -12,8 +12,10 @@ lit boundary instead of snapping back.
 
 A wild Pokémon fights back with its own moves, by an **archetype** read from its moveset: most close
 in to hit, ones with mostly ranged moves keep 6 to 10 blocks away and strafe, and one with nothing to
-fight with runs. It stands still through each windup while its attack animation plays: that is your
-opening to dodge. It also dodges some of your attacks.
+fight with runs. One that closes in stands still through each windup while its attack animation
+plays: that is your opening to dodge. One that keeps its range goes on moving while it fires
+(0.1.104 and later). It also dodges some of your attacks. With `/cac config wild_ai enabled off` it
+stands where it is and does nothing.
 
 **How it picks a move** (0.1.53 and later): each damaging move's chance is its power times its type
 effectiveness on the target, so a super-effective move comes up twice as often as a neutral one of
@@ -28,7 +30,8 @@ never picked; weather, terrain and side moves are left out for now.
 **How it defends**: against a strong move (power 80 or more) a wild Pokémon raises **Protect**
 instead of dashing, 30 % of the time (0.1.51 and later). The bubble goes up as the windup ends, it
 holds still while Protect lasts, and it pays the same Stamina and waits the same cooldown yours does,
-so it never chains Protect nor raises it mid-dash. `/cac config wild_ai protect_percent` sets how
+so it never chains Protect nor raises it mid-dash. It never spends on attacks the Stamina its dodge
+or Protect would need (0.1.104 and later), so a long exchange does not leave it unable to defend. `/cac config wild_ai protect_percent` sets how
 often (0 turns it off and it dodges as before) and `protect_min_power` how strong a move must be.
 
 - **It can start the fight**: an aggressive wild Pokémon that attacks you sends your lead out.
