@@ -890,7 +890,7 @@
               
               <article class="md-content__inner md-typeset">
                 
-    <p class="wiki-mod-version">Documented against Cobblemon Action Combat 0.1.101</p>
+    <p class="wiki-mod-version">Documented against Cobblemon Action Combat 0.1.104</p>
   
                   
 
@@ -906,8 +906,10 @@ lit boundary instead of snapping back.</p>
 <h2 id="wild-pokemon">Wild Pokémon<a class="headerlink" href="#wild-pokemon" title="Permanent link">&para;</a></h2>
 <p>A wild Pokémon fights back with its own moves, by an <strong>archetype</strong> read from its moveset: most close
 in to hit, ones with mostly ranged moves keep 6 to 10 blocks away and strafe, and one with nothing to
-fight with runs. It stands still through each windup while its attack animation plays: that is your
-opening to dodge. It also dodges some of your attacks.</p>
+fight with runs. One that closes in stands still through each windup while its attack animation
+plays: that is your opening to dodge. One that keeps its range goes on moving while it fires
+(0.1.104 and later). It also dodges some of your attacks. With <code>/cac config wild_ai enabled off</code> it
+stands where it is and does nothing.</p>
 <p><strong>How it picks a move</strong> (0.1.53 and later): each damaging move's chance is its power times its type
 effectiveness on the target, so a super-effective move comes up twice as often as a neutral one of
 the same power, and a move the target is immune to is never picked while another fits. It also uses
@@ -920,7 +922,8 @@ never picked; weather, terrain and side moves are left out for now.
 <p><strong>How it defends</strong>: against a strong move (power 80 or more) a wild Pokémon raises <strong>Protect</strong>
 instead of dashing, 30 % of the time (0.1.51 and later). The bubble goes up as the windup ends, it
 holds still while Protect lasts, and it pays the same Stamina and waits the same cooldown yours does,
-so it never chains Protect nor raises it mid-dash. <code>/cac config wild_ai protect_percent</code> sets how
+so it never chains Protect nor raises it mid-dash. It never spends on attacks the Stamina its dodge
+or Protect would need (0.1.104 and later), so a long exchange does not leave it unable to defend. <code>/cac config wild_ai protect_percent</code> sets how
 often (0 turns it off and it dodges as before) and <code>protect_min_power</code> how strong a move must be.</p>
 <ul>
 <li><strong>It can start the fight</strong>: an aggressive wild Pokémon that attacks you sends your lead out.
