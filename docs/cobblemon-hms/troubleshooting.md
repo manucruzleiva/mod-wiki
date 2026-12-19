@@ -3,6 +3,13 @@
 Common surprises, what causes them, and what to do. If yours is not here, post it in the
 [Discord](https://discord.gg/SwcwXcCN4k): it files the ticket for you.
 
+## What changed in 4.6.48 and 4.6.49?
+
+Nothing you can see in game. Both versions change only the mod's own test setup (a new check that
+plays alongside [PokeGyms](../pokegyms/gyms.md#hm-rewards)). HMs, the wheel, upkeep, the battle guard,
+commands and the config file work exactly as in 4.6.47, and no setting moved. Put the same build on
+the server and on every player's game.
+
 ## The game will not start and names Cobblemon
 
 Cobblemon HMs needs **Cobblemon 1.8.0 or newer**. On 1.7.x it refuses to load with a dependency error
