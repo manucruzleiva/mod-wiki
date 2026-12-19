@@ -40,7 +40,7 @@ From 2.3.2 it shows up in chat. Wild battles and PvP pay no bonus, so they show 
 
 Only to stay on the latest. 2.3.9 and 2.3.10 change the mod's own test setup and nothing else: battles,
 EXP, the move screen, commands and the config file work exactly as in 2.3.8, and no setting moved.
-Updating keeps the same rule as always: the same version on the server and on every player's game.
+If you update, update the server and every player's game together.
 
 ## I get vanilla XP from battles
 
