@@ -31,8 +31,8 @@ undone.
 
 On Cobblemon 1.8.0, Picnic 6.0.2 and older could come up one or two Pokémon short when the grass
 around the table was partly covered by snow layers or fallen leaves and the re-roll radius was small.
-Picnic 6.0.3 spawns on those spots itself, so they count like bare grass. Update Picnic; on Cobblemon
-1.8.4 and later this rarely happened anyway.
+Picnic 6.0.3 spawns on those spots itself, so they count like bare grass. Update Picnic. On Cobblemon
+1.8.4 and later Picnic almost never needs to do this.
 
 ## The table said it spawned Pokémon, but I can't see them
 
