@@ -3,6 +3,12 @@
 If yours is not here, post it in the [Discord](https://discord.gg/SwcwXcCN4k): it files the ticket
 for you.
 
+## What changed in 0.0.29?
+
+Nothing you can see in game. 0.0.29 fixes the mod's own NeoForge test setup only: pockets, tiers, the
+battle lock, keep-on-death, PC item storage, commands and the config file work exactly as in 0.0.28, and
+no setting moved. Put the same build on the server and on every player's game.
+
 ## The game will not start and names a mod
 
 One of the [requirements](getting-started.md#requirements) is missing or older than the satchel needs,
