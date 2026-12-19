@@ -8,6 +8,10 @@ for you.
 The server runs PokeTrades and your game does not. Install it on your game too: a trader's NPC data
 is sent to every client, and a client without the mod cannot read it.
 
+If the server also runs Radical Cobblemon Trainers and you are kicked with **Invalid player data**,
+update PokeTrades to **0.0.41** or newer. Before it, PokeTrades read the trainer RCT makes for each
+joining player as an NPC trainer, RCT threw, and the join failed.
+
 ## Right-clicking a trader does nothing
 
 Its interaction names a trader no datapack loads: the server log says which, once. If the line above
@@ -21,9 +25,11 @@ from then on.
 
 ## An RCT trainer does not keep what I gave it, or never says it will trade
 
-Update to PokeTrades **0.0.37** or newer. Before it, if PokeTrades loaded before Radical Cobblemon
+Update to PokeTrades **0.0.42** or newer. Before 0.0.37, if PokeTrades loaded before Radical Cobblemon
 Trainers, a trader with `"destination": "team"` did not add what it received to the trainer's team,
-and the "will trade with you now" chat line never arrived after a win.
+and the "will trade with you now" chat line never arrived after a win. Before 0.0.42 the same could
+happen on Fabric whatever the load order. Since 0.0.42 the server log says **Bound to rctmod's RCT
+API** at startup; a warning there instead lists the RCT instances it found: post it in the Discord.
 
 ## A trader has no money offers
 
