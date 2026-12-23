@@ -78,6 +78,12 @@ loads, so such a world opens again as it is: update Routes, nothing in the world
 still happens, send the crash report and the line `Could not prepare the Cobblemon habitat block` if
 `latest.log` has it.
 
+## Flowers or grass float in front of a tunnel
+
+Up to Routes 2.0.265, where a tunnel opened to the sky Routes cut the ground away but could leave the
+flower or tall grass that grew on it hanging in the air. Routes 2.0.266 and newer clear those plants
+too, as on open roads. Chunks generated before the update keep theirs: break them by hand.
+
 ## What to paste into a report
 
 For a road that looks wrong: `/routes debug gaps` and, if a bridge or a tunnel is involved,
