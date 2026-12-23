@@ -19,6 +19,10 @@ setting:
   },
   "gate": {
     "enabled": true
+  },
+  "look": {
+    "enabled": true,
+    "tint_strength": 30
   }
 }
 ```
@@ -30,8 +34,10 @@ setting:
 | `flee.enabled` | `true` | | Off: a missed ball does not wake the Pokémon; it vanishes in a puff within a few seconds. |
 | `flee.flee_ticks` | `60` | 1 to 1,200 | How long the run before it vanishes lasts, in ticks (20 ticks = 1 second). |
 | `gate.enabled` | `true` | | Off: other mods can no longer refuse a window (see [For mod developers](#for-mod-developers)), so every beaten wild gets one. |
+| `look.enabled` | `true` | | Off: a beaten Pokémon keeps its normal colours, with no red tint. |
+| `look.tint_strength` | `30` | 0 to 100 | How red a beaten Pokémon looks, in percent. |
 
-A missing value takes its default, and one out of range is pulled to the nearest end of its range. The
+A missing value takes its default, and one out of range is pulled to the nearest end of its range, with a warning in the log. The
 file is written back whole each time the mod reads or changes it, so every setting is always in it.
 
 !!! warning "A file that is not valid JSON"
@@ -46,11 +52,13 @@ the file.
 | Command | What it does |
 | --- | --- |
 | `/dcc config` | Lists every feature, whether each is on, and each setting (with its default when it differs). |
-| `/dcc config <window\|flee\|gate>` | Lists one feature. |
-| `/dcc config <window\|flee\|gate> enabled <true\|false>` | Switches a whole feature on or off. |
+| `/dcc config <window\|flee\|gate\|look>` | Lists one feature. |
+| `/dcc config <window\|flee\|gate\|look> enabled <true\|false>` | Switches a whole feature on or off. |
 | `/dcc config window window_seconds <5-3600>` | Sets the window's length, in seconds. |
 | `/dcc config flee flee_ticks <1-1200>` | Sets the run's length, in ticks. |
-| `/dcc config <window\|flee\|gate> reset` | Puts the feature back to its defaults and switches it on. |
+| `/dcc config look enabled <true\|false>` | Switches the red tint on or off. |
+| `/dcc config look tint_strength <0-100>` | Sets how red a beaten Pokémon looks, in percent. |
+| `/dcc config <window\|flee\|gate\|look> reset` | Puts the feature back to its defaults and switches it on. |
 
 The command takes numbers only inside each setting's range. A value outside it is refused by the
 command itself.
