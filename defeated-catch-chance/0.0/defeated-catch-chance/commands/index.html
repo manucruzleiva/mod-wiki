@@ -720,7 +720,7 @@
               
               <article class="md-content__inner md-typeset">
                 
-    <p class="wiki-mod-version">Documented against Cobblemon Defeated Catch Chance 0.0.29</p>
+    <p class="wiki-mod-version">Documented against Cobblemon Defeated Catch Chance 0.0.30</p>
   
                   
 
@@ -742,6 +742,10 @@ setting:</p>
 <span class="w">  </span><span class="p">},</span>
 <span class="w">  </span><span class="nt">"gate"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="nt">"enabled"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span>
+<span class="w">  </span><span class="p">},</span>
+<span class="w">  </span><span class="nt">"look"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"enabled"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"tint_strength"</span><span class="p">:</span><span class="w"> </span><span class="mi">30</span>
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>
 </code></pre></div>
@@ -785,9 +789,21 @@ setting:</p>
 <td></td>
 <td>Off: other mods can no longer refuse a window (see <a href="#for-mod-developers">For mod developers</a>), so every beaten wild gets one.</td>
 </tr>
+<tr>
+<td><code>look.enabled</code></td>
+<td><code>true</code></td>
+<td></td>
+<td>Off: a beaten Pokémon keeps its normal colours, with no red tint.</td>
+</tr>
+<tr>
+<td><code>look.tint_strength</code></td>
+<td><code>30</code></td>
+<td>0 to 100</td>
+<td>How red a beaten Pokémon looks, in percent.</td>
+</tr>
 </tbody>
 </table>
-<p>A missing value takes its default, and one out of range is pulled to the nearest end of its range. The
+<p>A missing value takes its default, and one out of range is pulled to the nearest end of its range, with a warning in the log. The
 file is written back whole each time the mod reads or changes it, so every setting is always in it.</p>
 <div class="admonition warning">
 <p class="admonition-title">A file that is not valid JSON</p>
@@ -810,11 +826,11 @@ the file.</p>
 <td>Lists every feature, whether each is on, and each setting (with its default when it differs).</td>
 </tr>
 <tr>
-<td><code>/dcc config &lt;window\|flee\|gate&gt;</code></td>
+<td><code>/dcc config &lt;window\|flee\|gate\|look&gt;</code></td>
 <td>Lists one feature.</td>
 </tr>
 <tr>
-<td><code>/dcc config &lt;window\|flee\|gate&gt; enabled &lt;true\|false&gt;</code></td>
+<td><code>/dcc config &lt;window\|flee\|gate\|look&gt; enabled &lt;true\|false&gt;</code></td>
 <td>Switches a whole feature on or off.</td>
 </tr>
 <tr>
@@ -826,7 +842,15 @@ the file.</p>
 <td>Sets the run's length, in ticks.</td>
 </tr>
 <tr>
-<td><code>/dcc config &lt;window\|flee\|gate&gt; reset</code></td>
+<td><code>/dcc config look enabled &lt;true\|false&gt;</code></td>
+<td>Switches the red tint on or off.</td>
+</tr>
+<tr>
+<td><code>/dcc config look tint_strength &lt;0-100&gt;</code></td>
+<td>Sets how red a beaten Pokémon looks, in percent.</td>
+</tr>
+<tr>
+<td><code>/dcc config &lt;window\|flee\|gate\|look&gt; reset</code></td>
 <td>Puts the feature back to its defaults and switches it on.</td>
 </tr>
 </tbody>
