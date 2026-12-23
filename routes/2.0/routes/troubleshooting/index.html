@@ -717,6 +717,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#the-world-crashes-as-it-opens-near-route-pokemon" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The world crashes as it opens, near route Pokémon
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#what-to-paste-into-a-report" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -853,6 +864,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#the-world-crashes-as-it-opens-near-route-pokemon" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The world crashes as it opens, near route Pokémon
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#what-to-paste-into-a-report" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -876,7 +898,7 @@
               
               <article class="md-content__inner md-typeset">
                 
-    <p class="wiki-mod-version" data-modrinth="PfmV1XPQ" data-version="2.0.264">Documented against Routes 2.0.264</p>
+    <p class="wiki-mod-version" data-modrinth="PfmV1XPQ" data-version="2.0.265">Documented against Routes 2.0.265</p>
   
                   
 
@@ -939,6 +961,13 @@ stays empty, read the line under it, <code>Roads: … · Spawn town: …</code>,
 <code>spawn-in-city: exit=</code>, <code>feature ALIVE</code>, <code>supercell […]: S settlements -&gt; N nodes, E edges</code> and
 <code>Xaero chunk-paint highlighter registered</code>. <code>Common init complete — route generation:</code> shows the
 global setting, not this world's.</p>
+<h2 id="the-world-crashes-as-it-opens-near-route-pokemon">The world crashes as it opens, near route Pokémon<a class="headerlink" href="#the-world-crashes-as-it-opens-near-route-pokemon" title="Permanent link">&para;</a></h2>
+<p>With Cobblemon 1.8, a world could crash while loading, or soon after, when two route Pokémon sources
+stood close to each other; the crash report says <code>lateinit property spawner has not been
+initialized</code>. Routes 2.0.265 and newer prepare every Cobblemon habitat block as soon as its chunk
+loads, so such a world opens again as it is: update Routes, nothing in the world needs removing. If it
+still happens, send the crash report and the line <code>Could not prepare the Cobblemon habitat block</code> if
+<code>latest.log</code> has it.</p>
 <h2 id="what-to-paste-into-a-report">What to paste into a report<a class="headerlink" href="#what-to-paste-into-a-report" title="Permanent link">&para;</a></h2>
 <p>For a road that looks wrong: <code>/routes debug gaps</code> and, if a bridge or a tunnel is involved,
 <code>/routes debug bridge</code> or <code>/routes debug bore</code>. For a town that should be connected and is not:
