@@ -2,7 +2,7 @@
 
 **Every mod shiero publishes ships under the same license** — every mod documented in this wiki carries
 the identical `LICENSE` file, word for word, and it ships **inside the jar** so you always have a copy. The short version: *if you make money, shiero makes
-money.* That file is the binding document; this page is the friendly summary.
+money.* That file is the binding document ([read the full text](https://github.com/manucruzleiva/mod-wiki/blob/main/LICENSE)); this page is the friendly summary.
 
 | What you are doing | Where you stand |
 |---|---|
