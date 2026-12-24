@@ -10,7 +10,7 @@ title: "Cobblemon Picnic"
 
 # Cobblemon Picnic
 
-Spawn-hunting, made cozy. Place a **Picnic Table**, left-click it, and the wild Pokémon around you
+Spawn-hunting, made cozy. Place a **Picnic Table**, right-click it, and the wild Pokémon around you
 are despawned and re-rolled into a fresh maximised spawn — hunt a shiny or a specific species
 without walking the map raw. It doubles as a social station: shiny aura, Pokémon care and trainer
 battles.
@@ -25,7 +25,50 @@ battles.
 </div>
 </div>
 
-## What can it do?
+![The wild Pokémon around a picnic table are swept away and new ones appear beside it](assets/store/gif-reroll-table.gif)
+
+## Features
+
+<div class="feature-block" markdown>
+<div markdown>
+
+### :material-star-four-points: Shiny aura
+
+Sit down and your team comes out. At an Expert table every seated player raises the shiny odds, and a full table doubles them. **[More](shiny-aura.md)**
+
+</div>
+
+![A trainer sits at the table, their team comes out around it and the aura sparkles](assets/store/gif-shiny-aura.gif)
+
+</div>
+
+<div class="feature-block" markdown>
+<div markdown>
+
+### :material-table-chair: Three tiers
+
+Basic, Advanced and Expert: more seats, a bigger radius and cheaper re-rolls. **[More](picnic-tables.md)**
+
+</div>
+
+![The three picnic tables side by side with Pokémon around them](assets/store/gif-tiers.gif)
+
+</div>
+
+<div class="feature-block" markdown>
+<div markdown>
+
+### :material-basket: Baskets for every dimension
+
+A Water, Fire or Strange basket makes the Expert table at home underwater, in the Nether or in the End. **[More](picnic-tables.md#baskets)**
+
+</div>
+
+![A picnic table on the sea floor: a re-roll brings a Magikarp](assets/store/gif-underwater-reroll.gif)
+
+</div>
+
+## Pages
 
 <div class="grid cards" markdown>
 

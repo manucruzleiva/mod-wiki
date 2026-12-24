@@ -1,7 +1,7 @@
 # Picnic Tables
 
-Picnic Tables are the core block of the mod. Each is a **3×2 multiblock**: the **center column**
-holds the **table cells** (re-roll + GUI), and the **side cells** are **benches** you can sit on, up
+Picnic Tables are the core block of the mod. Each is a **3×3 multiblock**: the **center column**
+holds the **table cells** (re-roll) and, at its end, the **basket** (GUI), and the **side cells** are **benches** you can sit on, up
 to the tier's seat cap. Leftover side cells stay empty.
 
 ## Tiers
@@ -345,7 +345,7 @@ with that emblem by themselves.
 
 The table **deploys in front of you**, with the **table column centred** on where you aim, oriented to
 your facing — the "wide" axis runs left-to-right relative to you. The structure is one block tall:
-benches on the sides, the functional table down the middle. All six cells must be free, and each table
+benches on the sides, the functional table down the middle. All nine cells must be free, and each table
 needs its own footprint, since overlapping structures interfere with each other's cells.
 
 **To pick it back up, break a bench.** Table cells take no mining damage — that's what keeps a re-roll
