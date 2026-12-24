@@ -36,6 +36,12 @@ Update to 2.3.1 or newer on the server and on every player's game. Fabric was no
 Before 2.3.2 the bonus was paid but its line was lost, because the battle had already closed.
 From 2.3.2 it shows up in chat. Wild battles and PvP pay no bonus, so they show nothing.
 
+## Do I need to update from 2.3.8 to 2.3.10?
+
+Only to stay on the latest. 2.3.9 and 2.3.10 change the mod's own test setup and nothing else: battles,
+EXP, the move screen, commands and the config file work exactly as in 2.3.8, and no setting moved.
+If you update, update the server and every player's game together.
+
 ## I get vanilla XP from battles
 
 That is the Trainer's share (a tenth of your Pokémon's EXP). An operator turns it off with

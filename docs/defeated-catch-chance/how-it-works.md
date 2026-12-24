@@ -14,6 +14,10 @@ A wild Pokémon that a **player beats in battle** does not vanish when the battl
 While the window is open the Pokémon does not move, make a sound or wake up. You can walk up to it and
 throw a ball.
 
+While it is down, the Pokémon has a red tint. Species with a sleep animation play it; the others keep
+still in their normal pose. The tint goes away the moment it wakes up and runs. Since 0.0.30; turn it off
+or change how red it is with the `look` settings in [Commands & Config](commands.md).
+
 The Pokémon stays at **1 HP for the whole window**. Cobblemon can still write 0 HP to a beaten wild
 after the battle is won, so the mod puts it back to 1 HP the moment that happens and checks the
 Pokémon's HP (not only its body's) every second. The countdown is not touched by this.

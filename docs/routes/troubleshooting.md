@@ -69,6 +69,21 @@ On the map, the paint is faint and only covers chunks your map has already seen;
 `Xaero chunk-paint highlighter registered`. `Common init complete — route generation:` shows the
 global setting, not this world's.
 
+## The world crashes as it opens, near route Pokémon
+
+With Cobblemon 1.8, a world could crash while loading, or soon after, when two route Pokémon sources
+stood close to each other; the crash report says `lateinit property spawner has not been
+initialized`. Routes 2.0.265 and newer prepare every Cobblemon habitat block as soon as its chunk
+loads, so such a world opens again as it is: update Routes, nothing in the world needs removing. If it
+still happens, send the crash report and the line `Could not prepare the Cobblemon habitat block` if
+`latest.log` has it.
+
+## Flowers or grass float in front of a tunnel
+
+Up to Routes 2.0.265, where a tunnel opened to the sky Routes cut the ground away but could leave the
+flower or tall grass that grew on it hanging in the air. Routes 2.0.266 and newer clear those plants
+too, as on open roads. Chunks generated before the update keep theirs: break them by hand.
+
 ## What to paste into a report
 
 For a road that looks wrong: `/routes debug gaps` and, if a bridge or a tunnel is involved,

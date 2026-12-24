@@ -24,6 +24,12 @@ libraries. See [Getting Started](getting-started.md#requirements).
 Fixed in 0.0.11: a caught Pokémon's body is let go as soon as the ball catches it. On an older build,
 update the mod.
 
+## What changed in the development build since 0.0.16?
+
+Nothing you can see in game. 0.0.17 to 0.0.29 change the mod's own test setup only: the window, the flee,
+the Nuzlocke gate, commands and the config file work exactly as in 0.0.16, and no setting moved. If you
+run a development build, put the same build on the server and on every player's game.
+
 ## The window is shorter or longer than 60 seconds
 
 It follows `window.window_seconds`, and the message above the hotbar says the exact number. The countdown
