@@ -35,12 +35,14 @@ Routes only connects the structures it finds in your world, and it decides that 
 structure. See [Which Structures Get Roads](which-structures.md). If one still looks wrong, the next
 section says what to send.
 
-With **Structurify** (Routes 2.0.257 or newer), a town that Structurify keeps from generating, for
-example with its flatness check or its biome check, gets no road: Routes asks the game whether the
-town really generates before it draws roads to it. A single structure turned off in Structurify
-(whole structure sets turned off already work), its distance-from-world-center limit and placement
-attempts above 1 are not taken into account yet, so a road can still end where such a town would
-have stood.
+With **Structurify** (Routes 2.0.268 or newer), roads only go to towns that really generate where
+Routes says. Routes asks Structurify itself: its flatness and biome checks, structures turned off one
+by one, the distance-from-world-center limits, "disable all structures" and placement attempts above
+1 (the town moves to the chunk Structurify picks, the same one `/locate` shows). If you change
+Structurify's config in a world you already explored, the roads already built stay; the town list for
+new land is rebuilt. Needs Structurify 2.0.36 or newer; with an older one Routes only takes the
+flatness and biome checks into account, as in 2.0.257. To plan as if Structurify weren't installed,
+turn off **Follow Structurify when planning towns** (`gen2_structurify_compat`).
 
 ## `/routes status` says nothing discovered, or my map shows no roads
 

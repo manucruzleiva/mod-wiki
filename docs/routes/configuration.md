@@ -200,7 +200,7 @@ below for settings that shape the network.
 
 ### Advanced
 
-Eleven options a first world rarely needs. The section starts closed.
+Options a first world rarely needs. The section starts closed.
 
 | Option | Default | Notes |
 | --- | --- | --- |
@@ -209,6 +209,7 @@ Eleven options a first world rarely needs. The section starts closed.
 | Town ids only | empty | exact structure ids that count as towns. Empty = the automatic rule |
 | Never start in | RS ocean village | towns that may never be the world's **first** town. They stay ordinary towns otherwise |
 | Check towns before building roads | on | check the town really generates before the network sends a road to it, so no road ends at an empty field |
+| Follow Structurify when planning towns | on | with Structurify installed, a town gets a road only if Structurify lets it generate, and at the spot Structurify moves it to (placement attempts, structures turned off, distance from the world center, disable all structures). Off: towns are planned as if Structurify weren't installed. Decided once, when the world is created (`gen2_structurify_compat`, `/routes config set gen2_structurify_compat <true\|false>`, Routes 2.0.268) |
 | Town size (blocks) | 64 | blocks across from which a settlement is a town rather than a village |
 | City size (blocks) | 128 | blocks across from which it is a city. `/routes debug settlements` shows how your world's towns fall into the three |
 | Shape the land with the road | on | the ground is road-shaped **before** anything is planted on it, instead of cut and filled afterwards. Decided once, when the world is created |
