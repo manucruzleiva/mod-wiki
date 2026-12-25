@@ -1383,3 +1383,29 @@ DOM node and one request per family rather than one per frame.
     padding: 0.5em 0.4em;
   }
 }
+
+.md-typeset .feature-block {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.2rem;
+  align-items: center;
+  margin: 1.6rem 0;
+}
+
+.md-typeset .feature-block img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.md-typeset .feature-block:nth-of-type(even) > :first-child {
+  order: 2;
+}
+
+@media (max-width: 720px) {
+  .md-typeset .feature-block {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .md-typeset .feature-block:nth-of-type(even) > :first-child {
+    order: 0;
+  }
+}
