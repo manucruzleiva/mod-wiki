@@ -111,8 +111,11 @@ flowchart TD
 - **Route trainers** — with [Radical Cobblemon Trainers](https://modrinth.com/mod/radical-cobblemon-trainers)
   installed, a trainer stands beside the road every 160 blocks as you explore it, with a team near your
   party's level, and swimmers at water spots. They stay where Routes put them: they don't vanish when
-  nobody is looking and they are saved with the world (trainers placed since 2.0.261; ones lost
-  before that are not placed again). No gym leaders, Elite Four or Champions.
+  nobody is looking and they are saved with the world (since 2.0.261). In a world played before
+  2.0.261, the first time you walk an explored road again, Routes 2.0.267 checks each trainer spot
+  once and puts back the trainer that is missing, without doubling one still standing (**Bring back
+  lost route trainers** in [Configuration](configuration.md#how-roads-look)). No gym leaders, Elite
+  Four or Champions.
   Without RCT nothing changes.
 - **Roads meet the town's own streets** — a road joins a town at the open end of a street, at street
   level, never behind a house or climbing into the air. A pack can mark its street ends with an open
