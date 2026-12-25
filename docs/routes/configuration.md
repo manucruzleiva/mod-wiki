@@ -62,6 +62,7 @@ Balanced and Roads are the defaults. Change one of those options by hand and its
 | Picnic stops | 3 | with [Cobblemon Picnic](../picnic/index.md) installed, the percent of rest stops that are a picnic table instead of a camp. 0 = never, 100 = every stop |
 | Route Pokémon | on | with Cobblemon 1.8 installed, wild Pokémon appear along the roads (see [Dynamic Routes](routes.md)). Off adds no new spots; the ones already there stay |
 | Route Pokémon from the biome | 90 | 0–100: how many route Pokémon spots pick from the Pokémon Cobblemon spawns in that biome; the rest come from anywhere, for the odd surprise. A land spot never gets a water Pokémon, so no Lapras in a desert, and a bridge gets flying Pokémon, from the biome when there are any. 100: biome Pokémon only. Only new spots change (`route_pokemon_biome_percent`, Routes 2.0.251; default 90 since 2.0.252) |
+| Bring back lost route trainers | on | with Radical Cobblemon Trainers installed, in a world played before Routes 2.0.261 the first walk along an explored road checks each of its trainer spots once: a spot with no RCT trainer within 16 blocks gets a new one, a trainer still standing is left alone. Roads don't change. Off: no spot is checked (`route_restore_lost_trainers`, Routes 2.0.267) |
 
 #### Road materials
 

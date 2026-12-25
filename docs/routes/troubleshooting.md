@@ -84,6 +84,14 @@ Up to Routes 2.0.265, where a tunnel opened to the sky Routes cut the ground awa
 flower or tall grass that grew on it hanging in the air. Routes 2.0.266 and newer clear those plants
 too, as on open roads. Chunks generated before the update keep theirs: break them by hand.
 
+## Route trainers are missing in an older world
+
+Up to Routes 2.0.260, route trainers placed with Radical Cobblemon Trainers could vanish when nobody
+was looking, and Routes never placed them again. Routes 2.0.267 and newer check each trainer spot of
+an explored road once, the next time you walk that road, and put back the trainer that is missing.
+A trainer still standing is not doubled. If a spot stays empty, check that **Bring back lost route
+trainers** is on (`/routes config set route_restore_lost_trainers true`).
+
 ## What to paste into a report
 
 For a road that looks wrong: `/routes debug gaps` and, if a bridge or a tunnel is involved,
