@@ -82,6 +82,8 @@ Summons a Trainer Ditto on demand, or wipes the slate for a player: it forgets t
 /hms config trader levels <min> <max>
 /hms config trader coins <min> <max>
 /hms config trader cobbledollars <true|false>  charge CobbleDollars (needs the mod)
+/hms config trader keepform <true|false>       a caught Trainer Ditto keeps its form
+/hms config trader ownedstall <true|false>     its owner can open its stall
 /hms config trader reload                    re-read trader_offers.json
 ```
 
