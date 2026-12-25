@@ -26,7 +26,50 @@ It runs entirely on your client. The server never needs to know you have it.
 </div>
 </div>
 
-## What can it do?
+![A trainer walks up a road to a raid den whose icon is already on the minimap](assets/store/gif-den-walk.gif)
+
+## Features
+
+<div class="feature-block" markdown>
+<div markdown>
+
+### :material-map-marker-radius: An icon on every raid den
+
+On the minimap and the world map, by tera type or by feature. **[More](map-icons.md)**
+
+</div>
+
+![A trainer and Pikachu by a fire raid den, with nine tera type icons on the minimap](assets/store/hero.jpg)
+
+</div>
+
+<div class="feature-block" markdown>
+<div markdown>
+
+### :material-tooltip-text: Hover for the details
+
+The Pokémon waiting inside, its stars, its tera type and how long until the next raid. **[More](map-icons.md#the-tooltip)**
+
+</div>
+
+![Hovering a den on the world map shows Charizard, five stars, Fire and the time to the next raid](assets/store/gif-den-details.gif)
+
+</div>
+
+<div class="feature-block" markdown>
+<div markdown>
+
+### :material-filter: Filters
+
+Hide the tiers you have outgrown, the types you are not hunting and inactive dens. **[More](configuration.md)**
+
+</div>
+
+![The same map with every den, then only five-star dens, then only Fire and Water dens](assets/store/gif-den-filters.gif)
+
+</div>
+
+## Pages
 
 <div class="grid cards" markdown>
 

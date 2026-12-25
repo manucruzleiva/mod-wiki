@@ -36,14 +36,14 @@ edits your own client's file.
 
     ---
 
-    The table is a **3×2 multiblock** that deploys **in front of you**, table column centred on where
-    you aim. Face the way you want it and place. All six cells need to be free.
+    The table is a **3×3 multiblock** that deploys **in front of you**, table column centred on where
+    you aim. Face the way you want it and place. All nine cells need to be free.
 
 - :material-bread-slice: **3 · Fuel it**
 
     ---
 
-    **Right-click** a centre cell to open the GUI and put **bread** in the fuel slot — or leave a
+    **Right-click** the basket at the end of the table to open the GUI and put **bread** in the fuel slot — or leave a
     [Picnic Basket](interactions-and-items.md#picnic-baskets) full of bread nearby and it pulls from
     that.
 
@@ -51,20 +51,20 @@ edits your own client's file.
 
     ---
 
-    **Left-click** a centre cell. The wild Pokémon around you are cleared and a fresh batch rolls in.
+    **Right-click** the table. The wild Pokémon around you are cleared and a fresh batch rolls in.
     The GUI slider sets how many.
 
 </div>
 
-## One button each
+## Controls
 
-| Input | On a **table** cell | On a **bench** cell |
-|---|---|---|
-| **Right-click** | Opens the GUI | Sit down |
-| **Left-click** | Re-roll | Break the structure |
+| **Right-click** on… | What it does |
+|---|---|
+| the **table** | Re-rolls the wild Pokémon, whatever you are holding |
+| the **basket** | Opens the GUI |
+| a **bench** | Sits you down |
 
-Table cells take **no mining damage**, so a re-roll can never destroy the table by accident. When you
-want the structure back in your inventory, hit a **bench**.
+Left-click mines the table, like any other block. When it breaks you get the whole structure back.
 
 ## What next?
 
