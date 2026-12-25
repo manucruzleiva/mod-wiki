@@ -739,6 +739,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#route-trainers-are-missing-in-an-older-world" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Route trainers are missing in an older world
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#what-to-paste-into-a-report" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -897,6 +908,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#route-trainers-are-missing-in-an-older-world" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Route trainers are missing in an older world
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#what-to-paste-into-a-report" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -920,7 +942,7 @@
               
               <article class="md-content__inner md-typeset">
                 
-    <p class="wiki-mod-version" data-modrinth="PfmV1XPQ" data-version="2.0.266">Documented against Routes 2.0.266</p>
+    <p class="wiki-mod-version" data-modrinth="PfmV1XPQ" data-version="2.0.267">Documented against Routes 2.0.267</p>
   
                   
 
@@ -994,6 +1016,13 @@ still happens, send the crash report and the line <code>Could not prepare the Co
 <p>Up to Routes 2.0.265, where a tunnel opened to the sky Routes cut the ground away but could leave the
 flower or tall grass that grew on it hanging in the air. Routes 2.0.266 and newer clear those plants
 too, as on open roads. Chunks generated before the update keep theirs: break them by hand.</p>
+<h2 id="route-trainers-are-missing-in-an-older-world">Route trainers are missing in an older world<a class="headerlink" href="#route-trainers-are-missing-in-an-older-world" title="Permanent link">&para;</a></h2>
+<p>Up to Routes 2.0.260, route trainers placed with Radical Cobblemon Trainers could vanish when nobody
+was looking, and Routes never placed them again. Routes 2.0.267 and newer check each trainer spot of
+an explored road once, the next time you walk that road, and put back the trainer that is missing.
+A trainer still standing is not doubled, and it stays by its spot from then on. In a world played with
+2.0.261 to 2.0.266, a trainer you moved away or removed by hand also comes back, once. If a spot stays empty, check that <strong>Bring back lost route
+trainers</strong> is on (<code>/routes config set route_restore_lost_trainers true</code>).</p>
 <h2 id="what-to-paste-into-a-report">What to paste into a report<a class="headerlink" href="#what-to-paste-into-a-report" title="Permanent link">&para;</a></h2>
 <p>For a road that looks wrong: <code>/routes debug gaps</code> and, if a bridge or a tunnel is involved,
 <code>/routes debug bridge</code> or <code>/routes debug bore</code>. For a town that should be connected and is not:
