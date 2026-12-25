@@ -150,7 +150,7 @@ file, not yours.
 | **TM price** | 4–32 relic coins | The coin band of the cheapest TMs, used only when `trader_offers.json` is first written |
 | **Pay with CobbleDollars** | off | With [CobbleDollars](https://modrinth.com/mod/cobbledollars) installed, the stall charges your balance instead of items ([below](#paying-with-cobbledollars)) |
 | **Captured one keeps its form** | off | Catch it and it stays a Trainer Ditto: its disguise, its shiny and its name. Off, it turns back into a plain Ditto |
-| **Its stall comes along** | on | With the setting above on, right-click your own Trainer Ditto to open its stall. The stock changes about as often as the trader visits. Only its owner can open it, and not in a battle |
+| **Its stall comes along** | on | With the setting above on, right-click your own Trainer Ditto with an empty hand to open its stall. The stock changes about as often as the trader visits. Only its owner can open it, and not in a battle |
 
 ```
 /hms config trader enabled <true|false>
