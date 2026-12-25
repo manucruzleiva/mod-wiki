@@ -81,6 +81,9 @@ near you; there is no chat message. Right-click it to open its stall.
 - **It turns up at random**, about every 30 minutes on average for the whole server, and stays about
   5 minutes before it wanders off.
 
+Catching it ends the visits for you. On servers with **Captured one keeps its form** on, you keep it
+as a Trainer Ditto, stall and all.
+
 Every price is in a file the server owner can edit; see
 [Configuration](configuration.md#trainer-ditto).
 
