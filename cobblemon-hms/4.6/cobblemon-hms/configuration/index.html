@@ -1182,7 +1182,7 @@
               
               <article class="md-content__inner md-typeset">
                 
-    <p class="wiki-mod-version" data-modrinth="JNfSyMuQ" data-version="4.6.49">Documented against Cobblemon HMs 4.6.49</p>
+    <p class="wiki-mod-version" data-modrinth="JNfSyMuQ" data-version="4.6.50">Documented against Cobblemon HMs 4.6.50</p>
   
                   
 
@@ -1441,6 +1441,16 @@ file, not yours.</p>
 <td>off</td>
 <td>With <a href="https://modrinth.com/mod/cobbledollars">CobbleDollars</a> installed, the stall charges your balance instead of items (<a href="#paying-with-cobbledollars">below</a>)</td>
 </tr>
+<tr>
+<td><strong>Captured one keeps its form</strong></td>
+<td>off</td>
+<td>Catch it and it stays a Trainer Ditto: its disguise, its shiny and its name. Off, it turns back into a plain Ditto</td>
+</tr>
+<tr>
+<td><strong>Its stall comes along</strong></td>
+<td>on</td>
+<td>With the setting above on, right-click your own Trainer Ditto with an empty hand to open its stall. The stock changes about as often as the trader visits. Only its owner can open it, and not in a battle</td>
+</tr>
 </tbody>
 </table>
 <div class="highlight"><pre><span></span><code>/hms config trader enabled &lt;true|false&gt;
@@ -1450,6 +1460,8 @@ file, not yours.</p>
 /hms config trader levels &lt;min&gt; &lt;max&gt;
 /hms config trader coins &lt;min&gt; &lt;max&gt;
 /hms config trader cobbledollars &lt;true|false&gt;
+/hms config trader keepform &lt;true|false&gt;
+/hms config trader ownedstall &lt;true|false&gt;
 /hms config trader reload
 </code></pre></div>
 <p>One appearance is <strong>one trader for the whole server</strong>, not one per player. The player it turns up
