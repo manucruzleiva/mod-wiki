@@ -50,11 +50,11 @@ extra:
     tree-carve:     { name: Tree Carve,                     version: 2.0.29, modrinth: qkkteeJr, repo: tree-carve }
     mid-battle-exp: { name: Cobblemon Mid-Battle EXP,       version: 2.3.10, modrinth: ShgrcSQY, repo: cobblemon-mid-battle-exp }
     poketowns:      { name: Cobblemon PokeTowns,            version: 0.0.17 }
-    action-combat:  { name: Cobblemon Action Combat,        version: 0.1.104, repo: cobblemon-action-combat }
-    poketrades:     { name: Cobblemon PokeTrades,           version: 0.0.42, repo: cobblemon-poketrades }
-    pokegyms:       { name: Cobblemon PokeGyms,             version: 0.0.58, repo: cobblemon-pokegyms }
-    defeated-catch-chance: { name: Cobblemon Defeated Catch Chance, version: 0.0.30, repo: cobblemon-defeated-catch-chance }
-    trainers-satchel: { name: Cobblemon Trainer's Satchel, version: 0.0.29, repo: cobblemon-trainers-satchel }
+    action-combat:  { name: Cobblemon Action Combat,        version: 0.1.104, modrinth: wRonREVN, repo: cobblemon-action-combat }
+    poketrades:     { name: Cobblemon PokeTrades,           version: 0.0.42, modrinth: RH30t2KE, repo: cobblemon-poketrades }
+    pokegyms:       { name: Cobblemon PokeGyms,             version: 0.0.58, modrinth: lZ4ZXn6T, repo: cobblemon-pokegyms }
+    defeated-catch-chance: { name: Cobblemon Defeated Catch Chance, version: 0.0.30, modrinth: QiiRCwSd, repo: cobblemon-defeated-catch-chance }
+    trainers-satchel: { name: Cobblemon Trainer's Satchel, version: 0.0.29, modrinth: DUFFNzVu, repo: cobblemon-trainers-satchel }
   deps:
     fabric-api:     { name: Fabric API,                  modrinth: fabric-api }
     flk:            { name: Fabric Language Kotlin,      modrinth: fabric-language-kotlin }
@@ -180,7 +180,6 @@ extra:
     poketowns:
       discontinued: true
     action-combat:
-      unreleased: true
       minecraft: "1.21.1"
       cobblemon: "1.8+"
       fabric: [flk, architectury]
@@ -190,8 +189,8 @@ extra:
         - [pokebelt, throwing Poké Balls mid-fight]
         - [rct, "its trainers fight in real time, and a win still counts; with tbcs, its win commands run too (0.1.49 or newer)"]
     poketrades:
-      unreleased: true
       minecraft: "1.21.1"
+      curseforge: 1688518
       cobblemon: "1.8+"
       cobblemon_note: 1.7.x is not supported
       fabric: [flk, architectury]
@@ -201,8 +200,8 @@ extra:
         - [rct, "trainers you beat trade with you, and what you give joins their team"]
         - [action-combat, "no trading during its real-time fights (0.1.48 or newer)"]
     pokegyms:
-      unreleased: true
       minecraft: "1.21.1"
+      curseforge: 1688521
       cobblemon: "1.8+"
       cobblemon_note: 1.7.x is not supported
       requires: [cobbledollars, rct, ccs]
@@ -214,15 +213,15 @@ extra:
         - [pkgbadges, "beating a City leader gives that leader's mainline badge"]
         - [action-combat, "its real-time gym fights give their result like a turn-based one"]
     defeated-catch-chance:
-      unreleased: true
       minecraft: "1.21.1"
+      curseforge: 1799170
       cobblemon: "1.8+"
       cobblemon_note: 1.7.x is not supported
       fabric: [flk, architectury]
       neoforge: [kff, architectury]
     trainers-satchel:
-      unreleased: true
       minecraft: "1.21.1"
+      curseforge: 1806294
       cobblemon: "1.8+"
       cobblemon_note: 1.7.x is not supported
       fabric: [accessories, fabric-api, architectury, flk]

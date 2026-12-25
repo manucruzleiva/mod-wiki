@@ -27,10 +27,6 @@ There is nothing to learn. Install it and win a wild battle. (Operators can
 </div>
 </div>
 
-!!! warning "Not released yet"
-    Defeated Catch Chance has no public download yet. These pages describe the current development
-    build, **0.0.30**. Anything not described here is not in the mod yet.
-
 ## Highlights
 
 - 💤 **[It stays down](how-it-works.md#the-window)**: a wild Pokémon a player beats lies on the ground,
@@ -51,4 +47,4 @@ There is nothing to learn. Install it and win a wild battle. (Operators can
 
 <!-- mod-spec -->
 
-No public download yet. New here? Start with **[Getting Started](getting-started.md)**.
+New here? Start with **[Getting Started](getting-started.md)**.
