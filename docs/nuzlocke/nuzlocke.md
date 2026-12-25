@@ -77,6 +77,11 @@ or merge zones you had spent. The setting says so where you pick it.
 Crossing into a new zone puts its name on screen as a title, with its state beside it: ○ free,
 ● an encounter in progress, ✔ caught, ✘ lost. The title can be switched off.
 
+The zone of an encounter is always **the one you are standing in**, the one on that title, never the
+one the wild Pokémon stands in. At the edge between two zones, a wild a few blocks across the line
+still counts for your zone: if the title says ✔ the ball bounces, if it says ○ the catch is yours and
+is logged there (since 1.5.103; before, the wild's side of the line decided).
+
 #### Zones a map maker drew
 
 A world builder can mark out their own towns, routes and areas with Routes'
