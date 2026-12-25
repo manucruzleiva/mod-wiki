@@ -25,6 +25,8 @@ die as one.
 </div>
 </div>
 
+![The first encounter of a zone: the chat warns it is the only chance, the ball closes and the capture is recorded](assets/store/gif-first-encounter.gif)
+
 ## What it does
 
 <div class="grid cards" markdown>

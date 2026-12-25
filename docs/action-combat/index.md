@@ -24,11 +24,6 @@ opponent, while your Trainer stays behind and backs you up with Poké Balls and 
 </div>
 </div>
 
-!!! warning "Not released yet"
-    Action Combat has no public download yet. These pages describe the current development build,
-    **0.1.101**, which has every feature planned for 1.0.0 and is being play-tested. Anything not
-    described here is not in the mod yet.
-
 ## Highlights
 
 - 🎮 **[You drive the Pokémon](controls.md)**: WASD, jump and fly at its own Speed, moves on 1-4 fired with the left click,
@@ -49,4 +44,4 @@ opponent, while your Trainer stays behind and backs you up with Poké Balls and 
 
 <!-- mod-spec -->
 
-No public download yet. New here? Start with **[Getting Started](getting-started.md)**.
+New here? Start with **[Getting Started](getting-started.md)**.

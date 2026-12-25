@@ -24,6 +24,8 @@ brings its own weather.
 </div>
 </div>
 
+![One punch fells a whole tree while Scyther stands by](assets/store/gif-cut-oak.gif)
+
 ## How it works
 
 1. **Send out a Pokémon** and open Cobblemon's interaction wheel on it.

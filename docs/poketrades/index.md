@@ -23,10 +23,6 @@ nearby, if you bring them the one they are asking for. The rarer the prize, the 
 </div>
 </div>
 
-!!! warning "Not released yet"
-    PokeTrades has no public download yet. These pages describe the current development build,
-    **0.0.42**. Anything not described here is not in the mod yet.
-
 ## Highlights
 
 - 🤝 **[Traders who are Cobblemon NPCs](traders.md#who-trades)**: talk to one and a trade screen
@@ -50,4 +46,4 @@ nearby, if you bring them the one they are asking for. The rarer the prize, the 
 
 <!-- mod-spec -->
 
-No public download yet. New here? Start with **[Getting Started](getting-started.md)**.
+New here? Start with **[Getting Started](getting-started.md)**.

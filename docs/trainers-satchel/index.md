@@ -22,11 +22,7 @@ Ultra Ball is always where you left it.
 </div>
 </div>
 
-!!! warning "Not released yet"
-    The Trainer's Satchel has no public download yet. These pages describe the current development
-    build, **0.0.29**: seven pockets with tag-based sorting and server rules, three tiers, sorting and slot
-    locks, keep-on-death, a battle lock with optional limits, evolution hints, planting from the bag, a
-    PokeBelt refill, the bag drawn on your back, and an unlimited item storage behind every Cobblemon PC, shared by Soul Link partners.
+![Going through the pockets of a full satchel, one tab per kind of item](assets/store/gif-pockets.gif)
 
 ## Highlights
 
@@ -55,4 +51,4 @@ Ultra Ball is always where you left it.
 
 <!-- mod-spec -->
 
-No public download yet. New here? Start with **[Getting Started](getting-started.md)**.
+New here? Start with **[Getting Started](getting-started.md)**.
