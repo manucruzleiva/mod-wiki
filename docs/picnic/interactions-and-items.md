@@ -223,7 +223,8 @@ in a table from before 5.0.0 shows in its old slot until you take it out.
 A picnic table is built in **16 cloth colours × 11 frame woods**, with **a wood per seat** on top of
 that, and every piece it is made of is in the Creative inventory. All of them are **flammable** —
 they burn like wood planks, which is what the [Nether](picnic-tables.md#where-each-table-can-go)
-exploits.
+exploits. The one exception is a table holding a **Fire Basket**: fire and lava leave it alone, in
+the Nether and everywhere else (since 6.0.5).
 
 The tables and dining benches are furniture in their own right: **you can sit on a bench**, and a
 row of either **joins up** into one long piece as you place them.
