@@ -300,6 +300,8 @@ has a **30% chance every second** of a flame taking hold on it. Nothing is destr
 burns from there under the normal fire rules, so you can still put it out. A **Water basket** is the
 exception in the other direction: a tableful of water in that heat goes up **the moment it arrives**.
 To picnic in the Nether properly, bring a Fire basket: nothing sets that table alight, anywhere.
+Since 6.0.5 it also puts out, within a second, any fire that touches it, so a burning netherrack
+floor or a lava pool next to it can't burn it down either.
 
 ![A picnic in the Nether](assets/store/gif-nether-picnic.gif)
 
